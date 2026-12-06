@@ -104,7 +104,8 @@ def clips():
             z = ['zoom+0.0006', 'if(eq(on,0),1.12,zoom-0.0006)'][i % 2]
             xs = ['iw/2-(iw/zoom/2)', 'iw/2-(iw/zoom/2)+on*0.15'][(i // 2) % 2]
             src = ['-i', b['img']]
-            base = f"[0:v]scale={W * 2}:{H * 2}:flags=lanczos,zoompan=z='{z}':x='{xs}':y='ih/2-(ih/zoom/2)':d={N}:s={W}x{H}:fps={FPS},setsar=1"
+            cx = b.get("cx", 0.5)
+            base = f"[0:v]crop='min(iw,ih*{W}/{H})':'min(ih,iw*{H}/{W})':'(iw-min(iw,ih*{W}/{H}))*{cx}':'(ih-min(ih,iw*{H}/{W}))/2',scale={W * 2}:{H * 2}:flags=lanczos,zoompan=z='{z}':x='{xs}':y='ih/2-(ih/zoom/2)':d={N}:s={W}x{H}:fps={FPS},setsar=1"
         fc = f"{base}[b];[b][2:v]overlay=0:0,format=yuv420p,fade=t=in:st=0:d=0.25[v]"
         run(['ffmpeg', '-v', 'error', '-y', *src, *aud, '-i', f'{WD}/o/{i:03d}.png', '-filter_complex', fc, '-map', '[v]', '-map', '1:a',
              '-t', f'{D:.3f}', '-r', str(FPS), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-b:a', '192k', o])
