@@ -1,0 +1,16 @@
+# Asrarverse 30-day challenge log (rebuilt 6 Dec 2026 — the original log was lost in the workspace reset)
+Challenge: 20 Nov–19 Dec 2026. Cadence: Short daily 19:30 PKT; long Mon/Wed/Fri 20:00 PKT. Metricool blogId 8231391, YouTube only (free plan 20 posts/month). Never post to Instagram najoomi_k.
+
+## Published IDs (YouTube)
+KY26 m38B8wpR8r4 · BB01 TWx1I7Oy_G0 · BH01 8I_KyzWNWIA · SUN01 30WeMGo6BDM · AL01 y8UrzHFO5pk · AS01 pfa-K7VBwO8 (2 Dec) · GY01 yJnyrL11-Cw (4 Dec)
+Shorts Dec: S_dart huqnCcYr-vA (2) · S_laika TkKscJ3AwwQ (3) · S_phaethon apkNKSlm5Cs (4) · S_grain rU5-0eI_RXU (5)
+Scheduled: S_gem1314 7 Dec 19:30 (456561493) · GE01 Geminids 7 Dec 20:00 (450236181)
+
+## Weekly review — 6 Dec 2026
+- Channel: 4 subs, 1,178 views, 33 videos (1 Dec: 4 / 1,058 / 25).
+- 20 Nov–5 Dec top: Supermoon Short (dated event "24 Nov ko…") 486 views = ~7x any other video. Other Shorts 10–75 views.
+- Long-form avg view % low (2–20%): opening isn't holding viewers → rule: deliver the promised answer/visual in the first 15 s; tighter cold open.
+- Decision: Shorts tied to dated sky events/news with the date in the title (Geminids 13–14 Dec, Supermoon 24 Dec, Ursids 22 Dec, solstice 21 Dec).
+- Honest status: YPP (1,000 subs + 4,000 h or 10M Shorts views) is not reachable by 19 Dec at current pace; keep building the library + event Shorts.
+- 3–5 Dec daily runs were missed (session idle); 6 Dec Short slot missed. Workspace reset on 6 Dec wiped studio; rebuilt lean ffmpeg pipeline in this repo (studio/).
+- Dec budget: 9/20 used.
