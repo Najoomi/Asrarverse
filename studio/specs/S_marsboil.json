@@ -1,7 +1,34 @@
-{"slug":"S_marsboil","mode":"short","workdir":"/home/claude/work/s_marsboil","header":"MARS PAR BINA SUIT? SIRF CHAND SECOND!","seed":13,
-"beats":[
-{"img":"/home/claude/work/ma01/img/astronaut_suit.png","ur":"اگر آپ مریخ پر بغیر سوٹ کے باہر نکلیں، تو کیا ہوگا؟","cap":"Agar aap MARS par bina suit ke bahar niklein, to kya hoga?"},
-{"img":"/home/claude/work/ma01/img/diagram_air.png","ur":"وہاں ہوا کا دباؤ زمین کے ایک فیصد سے بھی کم ہے۔ اور ہوا زیادہ تر کاربن ڈائی آکسائیڈ ہے۔","cap":"Hawa ka dabao Zameen ke 1% se bhi KAM, aur zyada tar CO2!"},
-{"img":"/home/claude/work/ma01/img/diagram_boil.png","ur":"اتنے کم دباؤ میں آپ کے منہ کا لعاب اور آنکھوں کا پانی ابلنے لگے گا۔","cap":"Itne kam dabao mein munh ka LAAB aur aankhon ka paani UBALNE lagega!"},
-{"img":"/home/claude/work/ma01/img/ali_shock.png","ur":"اور آپ چند سیکنڈ میں بے ہوش ہو جائیں گے۔","cap":"Aur aap CHAND SECOND mein behosh ho jayenge."},
-{"img":"/home/claude/work/ma01/img/mars_base.png","ur":"تو کیا ہم وہاں رہ سکتے ہیں؟ پوری کیس فائل آج رات آٹھ بجے، اسرارورس پر!","cap":"To kya hum wahan reh sakte hain? Case File AAJ RAAT 8 BAJE!"}]}
+{
+ "slug": "S_marsboil",
+ "mode": "short",
+ "workdir": "/home/claude/work/s_marsboil",
+ "header": "MARS PAR BINA SUIT? SIRF CHAND SECOND!",
+ "seed": 13,
+ "beats": [
+  {
+   "img": "/home/claude/work/ma01/img/astronaut_suit.png",
+   "ur": "اگر آپ مریخ پر بغیر سوٹ کے باہر نکلیں، تو کیا ہوگا؟",
+   "cap": "Agar aap MARS par bina suit ke bahar niklein, to kya hoga?"
+  },
+  {
+   "img": "/home/claude/work/s_marsboil/air_v.png",
+   "ur": "وہاں ہوا کا دباؤ زمین کے ایک فیصد سے بھی کم ہے۔ اور ہوا زیادہ تر کاربن ڈائی آکسائیڈ ہے۔",
+   "cap": "Hawa ka dabao Zameen ke 1% se bhi KAM, aur zyada tar CO2!"
+  },
+  {
+   "img": "/home/claude/work/s_marsboil/boil_v.png",
+   "ur": "اتنے کم دباؤ میں آپ کے منہ کا لعاب اور آنکھوں کا پانی ابلنے لگے گا۔",
+   "cap": "Itne kam dabao mein munh ka LAAB aur aankhon ka paani UBALNE lagega!"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/ali_shock.png",
+   "ur": "اور آپ چند سیکنڈ میں بے ہوش ہو جائیں گے۔",
+   "cap": "Aur aap CHAND SECOND mein behosh ho jayenge."
+  },
+  {
+   "img": "/home/claude/work/ma01/img/mars_base.png",
+   "ur": "تو کیا ہم وہاں رہ سکتے ہیں؟ پوری کیس فائل آج رات آٹھ بجے، اسرارورس پر!",
+   "cap": "To kya hum wahan reh sakte hain? Case File AAJ RAAT 8 BAJE!"
+  }
+ ]
+}
