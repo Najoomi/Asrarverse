@@ -237,14 +237,14 @@
    "sec": "RADIATION"
   },
   {
-   "img": "/home/claude/work/ma01/img/dust_storm.png",
+   "img": "/home/claude/work/ma01/img/mars_sky.png",
    "ur": "پانچواں مسئلہ: گرد۔ مریخ پر کبھی کبھی ایسے گرد کے طوفان آتے ہیں جو پورے سیارے کو ڈھک لیتے ہیں۔",
    "cap": "Problem five: dust. Mars sometimes has dust storms that cover the whole planet.",
    "tag": "TOOFAN",
    "sec": "GARD"
   },
   {
-   "img": "/home/claude/work/ma01/img/solar_rover.png",
+   "img": "/home/claude/work/ma01/img/rover_rad.png",
    "ur": "دو ہزار اٹھارہ میں ایسے ہی ایک طوفان نے سورج کی روشنی روک دی، اور ناسا کا روور اپرچونٹی ہمیشہ کے لیے خاموش ہو گیا۔",
    "cap": "In 2018, a storm like that blocked the sunlight, and NASA's Opportunity rover went silent forever.",
    "tag": "2018",
@@ -265,21 +265,21 @@
    "sec": "GRAVITY"
   },
   {
-   "img": "/home/claude/work/ma01/img/ali_jump.png",
+   "img": "/home/claude/work/ma01/img/ali_happy.png",
    "ur": "علی ہنستا ہے: \"یعنی میں وہاں بہت اونچی چھلانگ لگا سکوں گا!\"",
    "cap": "Ali laughs: \"So I'd be able to jump really high there!\"",
    "tag": "",
    "sec": "GRAVITY"
   },
   {
-   "img": "/home/claude/work/ma01/img/space_station.png",
+   "img": "/home/claude/work/ma01/img/ship_space.png",
    "ur": "حمزہ کہتا ہے: \"ہاں، لیکن خلا میں رہنے والے خلابازوں کی ہڈیاں اور پٹھے کمزور ہونے لگتے ہیں۔\"",
    "cap": "Hamza: \"Yes, but astronauts who live in space start losing bone and muscle.\"",
    "tag": "HADDIYAN",
    "sec": "GRAVITY"
   },
   {
-   "img": "/home/claude/work/ma01/img/space_station.png",
+   "img": "/home/claude/work/ma01/img/ship_space.png",
    "ur": "مریخ کی کم کشش ثقل میں سالوں رہنے کا جسم پر کیا اثر ہوگا؟ سچ یہ ہے کہ ابھی کسی کو پکا نہیں پتا۔",
    "cap": "What would years in Mars' low gravity do to the body? The honest answer: nobody knows for sure yet.",
    "tag": "ANJAAN",
@@ -300,14 +300,14 @@
    "sec": "UMEED"
   },
   {
-   "img": "/home/claude/work/ma01/img/ice_poles.png",
+   "img": "/home/claude/work/ma01/img/mars_globe.png",
    "ur": "سب سے اچھی خبر: مریخ پر پانی ہے۔ زیادہ تر برف کی شکل میں، قطبوں پر اور سطح کے نیچے۔",
    "cap": "The best news: Mars has water. Mostly as ice, at the poles and under the surface.",
    "tag": "PAANI",
    "sec": "UMEED"
   },
   {
-   "img": "/home/claude/work/ma01/img/ice_poles.png",
+   "img": "/home/claude/work/ma01/img/mars_globe.png",
    "ur": "برف کو پگھلا کر پینے کا پانی بن سکتا ہے۔ اور پانی کو توڑ کر آکسیجن اور راکٹ کا ایندھن بھی۔",
    "cap": "Melted ice can become drinking water. And water can be split into oxygen and rocket fuel.",
    "tag": "",
@@ -328,14 +328,14 @@
    "sec": "UMEED"
   },
   {
-   "img": "/home/claude/work/ma01/img/helicopter.png",
+   "img": "/home/claude/work/ma01/img/rover_rad.png",
    "ur": "اور اسی مشن کے ساتھ ایک چھوٹا ہیلی کاپٹر، انجینیوٹی، کسی دوسرے سیارے پر اپنی طاقت سے، کنٹرول کے ساتھ اڑنے والی پہلی مشین بنا۔",
    "cap": "And with the same mission, a little helicopter, Ingenuity, became the first aircraft to make a powered, controlled flight on another planet.",
    "tag": "INGENUITY",
    "sec": "UMEED"
   },
   {
-   "img": "/home/claude/work/ma01/img/asia_missions.png",
+   "img": "/home/claude/work/ma01/img/mars_globe.png",
    "ur": "مریخ تک صرف امریکہ نہیں پہنچا۔ انڈیا کا منگل یان، متحدہ عرب امارات کا ہوپ، اور چین کا تیان وین ون بھی وہاں پہنچ چکے ہیں۔",
    "cap": "It's not only America. India's Mangalyaan, the UAE's Hope, and China's Tianwen-1 have also reached Mars.",
    "tag": "ASIA BHI",

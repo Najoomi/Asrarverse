@@ -15,7 +15,7 @@ if todo:
     torch.set_num_threads(2)
     p = StableDiffusionPipeline.from_pretrained('Lykon/AAM_AnyLora_AnimeMix', torch_dtype=torch.float32, safety_checker=None, requires_safety_checker=False)
     p.scheduler = LCMScheduler.from_config(p.scheduler.config)
-    p.load_lora_weights('latent-consistency/lcm-lora-sdv1-5'); p.fuse_lora(); p.unload_lora_weights()
+    p.load_lora_weights('latent-consistency/lcm-lora-sdv1-5', weight_name='pytorch_lora_weights.safetensors'); p.fuse_lora(); p.unload_lora_weights()
     p.vae.enable_tiling(); p.enable_attention_slicing(); gc.collect()
     for i, (k, v) in enumerate(todo):
         pr = v.replace('ALI', ALI).replace('HAMZA', HAM)

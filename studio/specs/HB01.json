@@ -1,0 +1,378 @@
+{
+ "slug": "HB01",
+ "mode": "long",
+ "workdir": "/home/claude/work/hb01/out",
+ "title": "KHALA MEIN JISM",
+ "sub": "Space mein insani jism ke saath kya hota hai",
+ "next": "JALD AA RAHI HAI",
+ "seed": 11,
+ "beats": [
+  {
+   "img": "/home/claude/work/hb01/img/iss_window.png",
+   "ur": "علی ٹی وی پر ایک خلاباز کو دیکھ رہا ہے، جو خلائی اسٹیشن میں ہوا میں تیر رہا ہے۔",
+   "cap": "Ali is watching an astronaut on TV, floating in the air inside a space station.",
+   "tag": "EK SAWAL",
+   "sec": ""
+  },
+  {
+   "img": "/home/claude/work/hb01/img/ali_tv.png",
+   "ur": "علی کہتا ہے: \"واہ! کتنا مزہ ہوگا۔ بس تیرتے رہو، کوئی وزن نہیں!\"",
+   "cap": "Ali: \"Wow! How fun. Just float around, no weight at all!\"",
+   "tag": "",
+   "sec": ""
+  },
+  {
+   "img": "/home/claude/work/hb01/img/hamza_think.png",
+   "ur": "حمزہ کہتا ہے: \"مزہ تو ہے، علی۔ لیکن کیا تمہیں پتا ہے کہ وہاں جسم کے ساتھ کیا کیا ہوتا ہے؟\"",
+   "cap": "Hamza: \"It's fun, Ali. But do you know what happens to the body up there?\"",
+   "tag": "",
+   "sec": ""
+  },
+  {
+   "img": "/home/claude/work/hb01/img/casefile.png",
+   "ur": "تو آج کا سوال: خلا میں انسانی جسم کے ساتھ کیا ہوتا ہے؟ اور واپس آ کر کیا ہوتا ہے؟",
+   "cap": "So today's question: what happens to the human body in space? And what happens when you come back?",
+   "tag": "EK SAWAL",
+   "sec": ""
+  },
+  {
+   "card": "title",
+   "img": "/home/claude/work/hb01/img/iss_orbit.png",
+   "dur": 4.0
+  },
+  {
+   "img": "/home/claude/work/hb01/img/iss_orbit.png",
+   "ur": "بین الاقوامی خلائی اسٹیشن زمین سے تقریباً چار سو کلومیٹر اوپر چکر لگاتا ہے۔",
+   "cap": "The International Space Station circles about four hundred kilometres above Earth.",
+   "tag": "ISS",
+   "sec": "KHALAI STATION"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/iss_orbit.png",
+   "ur": "یہ تقریباً نوے منٹ میں زمین کا ایک چکر پورا کرتا ہے۔",
+   "cap": "It completes one orbit of Earth in about ninety minutes.",
+   "tag": "90 MINUTE",
+   "sec": "KHALAI STATION"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/sunrise_orbit.png",
+   "ur": "یعنی وہاں کے لوگ ایک دن میں تقریباً سولہ بار سورج نکلتا اور ڈوبتا دیکھتے ہیں۔",
+   "cap": "So the people there see the Sun rise and set about sixteen times a day.",
+   "tag": "16 SUBHEIN",
+   "sec": "KHALAI STATION"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/ali_question.png",
+   "ur": "علی پوچھتا ہے: \"لیکن وہاں کشش ثقل کیوں نہیں ہوتی؟\"",
+   "cap": "Ali asks: \"But why is there no gravity up there?\"",
+   "tag": "",
+   "sec": "KHALAI STATION"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/falling_ball.png",
+   "ur": "حمزہ کہتا ہے: \"اصل میں وہاں کشش ثقل تقریباً نوے فیصد ہے۔ اسٹیشن اور خلاباز سب مسلسل زمین کی طرف گر رہے ہیں۔\"",
+   "cap": "Hamza: \"Actually, gravity up there is still about ninety percent. The station and the astronauts are all constantly falling toward Earth.\"",
+   "tag": "GIRTE RAHO",
+   "sec": "KHALAI STATION"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/falling_ball.png",
+   "ur": "لیکن وہ اتنی تیزی سے آگے بڑھ رہے ہیں کہ زمین کے گول کنارے سے آگے نکلتے رہتے ہیں۔ اسی لیے وہ تیرتے محسوس ہوتے ہیں۔",
+   "cap": "But they move forward so fast that they keep missing the curve of the Earth. That's why they feel weightless.",
+   "tag": "",
+   "sec": "KHALAI STATION"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/puffy_face.png",
+   "ur": "اب جسم کی کہانی۔ زمین پر کشش ثقل ہمارے خون اور جسم کے پانی کو نیچے، ٹانگوں کی طرف کھینچتی ہے۔",
+   "cap": "Now the body's story. On Earth, gravity pulls our blood and body fluids down toward our legs.",
+   "tag": "CHEHRA",
+   "sec": "PEHLE DIN"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/puffy_face.png",
+   "ur": "خلا میں یہ کھنچاؤ نہیں ہوتا۔ اس لیے پانی اوپر کی طرف چلا جاتا ہے۔ چہرہ پھولا پھولا لگتا ہے، اور ٹانگیں پتلی۔",
+   "cap": "In space that pull is missing, so fluid shifts upward. The face looks puffy, and the legs look thin.",
+   "tag": "SOOJA CHEHRA",
+   "sec": "PEHLE DIN"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/puffy_face.png",
+   "ur": "اکثر خلابازوں کو شروع میں ایسا لگتا ہے جیسے ہر وقت زکام ہو۔ ناک بند سی۔",
+   "cap": "Many astronauts feel like they have a constant cold at first. A stuffy nose.",
+   "tag": "NAAK BAND",
+   "sec": "PEHLE DIN"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/dizzy.png",
+   "ur": "شروع کے دنوں میں بہت سے خلابازوں کو چکر اور متلی بھی ہوتی ہے۔ کیونکہ کان کا توازن کا نظام الجھ جاتا ہے۔",
+   "cap": "In the first days, many astronauts also feel dizzy and sick. Because the inner ear's balance system gets confused.",
+   "tag": "CHAKKAR",
+   "sec": "PEHLE DIN"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/dizzy.png",
+   "ur": "دماغ کو اوپر اور نیچے کا پتا نہیں چلتا۔ عام طور پر چند دنوں میں جسم عادی ہو جاتا ہے۔",
+   "cap": "The brain can't tell up from down. Usually the body adapts within a few days.",
+   "tag": "",
+   "sec": "PEHLE DIN"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/taller.png",
+   "ur": "اور ایک مزے کی بات: خلا میں انسان کا قد بڑھ جاتا ہے!",
+   "cap": "And a fun one: in space, people get taller!",
+   "tag": "LAMBA QADD",
+   "sec": "LAMBA QADD"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/spine.png",
+   "ur": "کیونکہ ریڑھ کی ہڈی کے مہروں کے بیچ دباؤ ختم ہو جاتا ہے، اور وہ تھوڑا پھیل جاتے ہیں۔",
+   "cap": "Because the spine is no longer squeezed by gravity, the discs between the vertebrae expand a little and the spine stretches out.",
+   "tag": "REEDH KI HADDI",
+   "sec": "LAMBA QADD"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/taller.png",
+   "ur": "قد تقریباً تین فیصد تک بڑھ سکتا ہے۔ لیکن زمین پر واپس آ کر پھر پرانا ہو جاتا ہے۔ اور کمر میں درد بھی ہو سکتا ہے۔",
+   "cap": "Height can increase by up to about three percent. But back on Earth it returns to normal. And back pain can come with it.",
+   "tag": "~3%",
+   "sec": "LAMBA QADD"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/ali_happy.png",
+   "ur": "علی ہنستا ہے: \"تو میں خلا میں جا کر لمبا ہو جاؤں گا!\"",
+   "cap": "Ali laughs: \"So I'll go to space and get taller!\"",
+   "tag": "",
+   "sec": "LAMBA QADD"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/hamza_think.png",
+   "ur": "حمزہ کہتا ہے: \"تھوڑی دیر کے لیے۔ اب سنو اصل خطرے۔\"",
+   "cap": "Hamza: \"Only for a while. Now listen to the real dangers.\"",
+   "tag": "",
+   "sec": "LAMBA QADD"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/bones.png",
+   "ur": "پہلا بڑا خطرہ: ہڈیاں۔ زمین پر چلتے پھرتے ہماری ہڈیاں ہر وقت وزن اٹھاتی ہیں، اور اسی سے مضبوط رہتی ہیں۔",
+   "cap": "The first big danger: bones. On Earth, our bones carry weight all day, and that keeps them strong.",
+   "tag": "HADDIYAN",
+   "sec": "HADDIYAN AUR PATTHE"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/bones.png",
+   "ur": "خلا میں یہ کام نہیں رہتا۔ وزن اٹھانے والی ہڈیاں، جیسے کولہے اور ٹانگیں، ہر مہینے تقریباً ایک فیصد یا اس سے زیادہ کمزور ہو سکتی ہیں۔",
+   "cap": "In space that work disappears. Weight-bearing bones, like the hips and legs, can lose about one percent or more each month.",
+   "tag": "~1% / MAHINA",
+   "sec": "HADDIYAN AUR PATTHE"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/muscles.png",
+   "ur": "دوسرا: پٹھے۔ جو پٹھے ہمیں سیدھا کھڑا رکھتے ہیں، وہ خلا میں کم کام کرتے ہیں اور سکڑنے لگتے ہیں۔",
+   "cap": "Second: muscles. The muscles that hold us upright do less work in space and start to shrink.",
+   "tag": "PATTHE",
+   "sec": "HADDIYAN AUR PATTHE"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/heart.png",
+   "ur": "دل بھی ایک پٹھا ہے۔ وہاں اسے خون اوپر پمپ کرنے کے لیے کم زور لگانا پڑتا ہے، اس لیے وہ بھی بدلتا ہے۔",
+   "cap": "The heart is a muscle too. Up there it works less hard to pump blood upward, so it changes as well.",
+   "tag": "DIL",
+   "sec": "HADDIYAN AUR PATTHE"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/treadmill.png",
+   "ur": "اسی لیے خلائی اسٹیشن پر خلاباز روزانہ تقریباً دو گھنٹے ورزش کرتے ہیں۔ پٹے باندھ کر ٹریڈمل پر دوڑ، اور وزن کی مشین۔",
+   "cap": "That's why astronauts on the station exercise about two hours every day. Running strapped to a treadmill, and a weight machine.",
+   "tag": "2 GHANTE",
+   "sec": "HADDIYAN AUR PATTHE"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/ali_question.png",
+   "ur": "علی حیران ہوتا ہے: \"خلا میں بھی روز جم؟\"",
+   "cap": "Ali, surprised: \"Gym every day, even in space?\"",
+   "tag": "",
+   "sec": "HADDIYAN AUR PATTHE"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/hamza_think.png",
+   "ur": "حمزہ کہتا ہے: \"ہاں۔ اور پھر بھی ہمیشہ پوری طرح نقصان نہیں رکتا۔\"",
+   "cap": "Hamza: \"Yes. And even then, it doesn't always fully stop the loss.\"",
+   "tag": "",
+   "sec": "HADDIYAN AUR PATTHE"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/eye.png",
+   "ur": "تیسرا: آنکھیں۔ کچھ خلابازوں میں لمبے مشن کے دوران نظر بدل جاتی ہے۔",
+   "cap": "Third: eyes. On long missions, some astronauts' vision changes.",
+   "tag": "AANKHEIN",
+   "sec": "AANKHEIN"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/eye.png",
+   "ur": "سائنسدان اسے ایس اے این ایس کہتے ہیں، یعنی خلائی پرواز سے جڑی دماغ اور آنکھ کی تبدیلیاں۔ اس کی پوری وجہ ابھی تحقیق میں ہے۔",
+   "cap": "Scientists call it SANS, spaceflight-associated neuro-ocular syndrome. Its full cause is still being researched.",
+   "tag": "SANS",
+   "sec": "AANKHEIN"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/eye.png",
+   "ur": "ایک خیال یہ ہے کہ سر کی طرف جانے والا اضافی پانی آنکھ کے پچھلے حصے پر دباؤ ڈالتا ہے۔",
+   "cap": "One idea is that the extra fluid moving toward the head puts pressure on the back of the eye.",
+   "tag": "",
+   "sec": "AANKHEIN"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/radiation.png",
+   "ur": "چوتھا خطرہ وہی پرانا: ریڈی ایشن۔",
+   "cap": "The fourth danger is an old one: radiation.",
+   "tag": "RADIATION",
+   "sec": "RADIATION"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/earth_shield.png",
+   "ur": "خلائی اسٹیشن زمین کی مقناطیسی ڈھال کے اندر ہے، پھر بھی وہاں ریڈی ایشن زمین کی سطح سے کہیں زیادہ ہے۔",
+   "cap": "The space station is inside Earth's magnetic shield, yet radiation there is far higher than on the ground.",
+   "tag": "DHAAL",
+   "sec": "RADIATION"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/earth_shield.png",
+   "ur": "اسی لیے ہر خلاباز کی ریڈی ایشن ناپی جاتی ہے، اور زندگی بھر کی ایک حد مقرر ہوتی ہے۔",
+   "cap": "That's why every astronaut's radiation dose is measured, with a lifetime limit set.",
+   "tag": "",
+   "sec": "RADIATION"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/sleep.png",
+   "ur": "پانچواں: نیند۔ دن میں سولہ صبحوں کا مطلب، جسم کی گھڑی الجھ جاتی ہے۔",
+   "cap": "Fifth: sleep. Sixteen sunrises a day means the body clock gets confused.",
+   "tag": "NEEND",
+   "sec": "NEEND AUR KHANA"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/sleep.png",
+   "ur": "خلاباز دیوار سے بندھے سلیپنگ بیگ میں سوتے ہیں، تاکہ نیند میں تیرتے ہوئے کسی چیز سے نہ ٹکرائیں۔",
+   "cap": "Astronauts sleep in sleeping bags tied to the wall, so they don't drift into things while asleep.",
+   "tag": "SLEEPING BAG",
+   "sec": "NEEND AUR KHANA"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/food.png",
+   "ur": "اور کھانا؟ سر کی طرف پانی جمع ہونے سے ناک بند رہتی ہے، اس لیے کئی خلابازوں کو کھانا پھیکا لگتا ہے۔ اسی لیے بہت سے خلاباز تیز مصالحے والا کھانا اور چٹنی پسند کرتے ہیں!",
+   "cap": "And food? With fluid in the head and a stuffy nose, many astronauts find food bland. So many of them love spicy food and hot sauce!",
+   "tag": "KHANA",
+   "sec": "NEEND AUR KHANA"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/ali_happy.png",
+   "ur": "علی کہتا ہے: \"یعنی خلا میں بھی مرچ والی بریانی چلے گی!\"",
+   "cap": "Ali: \"So spicy biryani works even in space!\"",
+   "tag": "",
+   "sec": "NEEND AUR KHANA"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/twins.png",
+   "ur": "اب سب سے مشہور تجربہ۔ ناسا کے پاس دو جڑواں بھائی تھے، اسکاٹ اور مارک کیلی۔ دونوں خلاباز۔",
+   "cap": "Now the most famous experiment. NASA had twin brothers, Scott and Mark Kelly. Both astronauts.",
+   "tag": "JUDWAN",
+   "sec": "JUDWAN TAJURBA"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/twins.png",
+   "ur": "دو ہزار پندرہ اور سولہ میں اسکاٹ تقریباً ایک سال، تین سو چالیس دن، خلائی اسٹیشن پر رہا۔ اور مارک زمین پر۔",
+   "cap": "In 2015 and 2016, Scott spent almost a year, three hundred and forty days, on the station. Mark stayed on Earth.",
+   "tag": "340 DIN",
+   "sec": "JUDWAN TAJURBA"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/twins.png",
+   "ur": "پھر سائنسدانوں نے دونوں کا موازنہ کیا: خون، دل، آنکھیں، دماغ، اور جینز تک۔",
+   "cap": "Then scientists compared the two: blood, heart, eyes, brain, even genes.",
+   "tag": "MUQABLA",
+   "sec": "JUDWAN TAJURBA"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/dna.png",
+   "ur": "زیادہ تر تبدیلیاں واپسی کے چند مہینوں میں معمول پر آ گئیں۔ لیکن کچھ تبدیلیاں زیادہ دیر رہیں۔",
+   "cap": "Most changes returned to normal within months of coming back. But some lasted longer.",
+   "tag": "NATEEJA",
+   "sec": "JUDWAN TAJURBA"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/dna.png",
+   "ur": "نتیجہ: انسانی جسم حیرت انگیز حد تک ڈھل جاتا ہے۔ لیکن مریخ جیسے لمبے سفر کے لیے ابھی بہت کچھ سیکھنا باقی ہے۔",
+   "cap": "The verdict: the human body adapts amazingly well. But for long trips like Mars, there's still a lot to learn.",
+   "tag": "",
+   "sec": "JUDWAN TAJURBA"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/landing.png",
+   "ur": "اور واپسی؟ کئی مہینے تیرنے کے بعد، زمین پر جسم کو پھر سے وزن اٹھانا سیکھنا پڑتا ہے۔",
+   "cap": "And coming back? After months of floating, the body has to learn to carry weight again.",
+   "tag": "WAPSI",
+   "sec": "WAPSI"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/landing.png",
+   "ur": "اسی لیے اترتے ہی اکثر خلابازوں کو کرسی پر بٹھا کر لے جایا جاتا ہے۔ چلنا، کھڑا ہونا، سب مشکل لگتا ہے۔",
+   "cap": "That's why astronauts are often helped out and seated right after landing. Walking and standing feel hard.",
+   "tag": "KURSI",
+   "sec": "WAPSI"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/rehab.png",
+   "ur": "پھر کئی ہفتوں تک ورزش اور ڈاکٹری دیکھ بھال ہوتی ہے۔ ہڈیوں کو پوری طرح واپس آنے میں اس سے بھی زیادہ وقت لگ سکتا ہے۔",
+   "cap": "Then comes weeks of exercise and medical care. Bones can take even longer to fully recover.",
+   "tag": "HAFTON KI MEHNAT",
+   "sec": "WAPSI"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/ali_question.png",
+   "ur": "علی کہتا ہے: \"تو خلاباز سپر ہیرو نہیں، بلکہ بہت محنتی لوگ ہیں!\"",
+   "cap": "Ali: \"So astronauts aren't superheroes, they're really hard-working people!\"",
+   "tag": "",
+   "sec": "WAPSI"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/earth_blue.png",
+   "ur": "تو کیس فائل کا نتیجہ: خلا میں جسم بدلتا ہے۔ چہرہ پھولتا ہے، قد بڑھتا ہے، ہڈیاں اور پٹھے کمزور ہوتے ہیں، نیند الجھتی ہے۔",
+   "cap": "So, the case file verdict: in space the body changes. The face puffs up, height grows, bones and muscles weaken, sleep gets confused.",
+   "tag": "NATEEJA",
+   "sec": "NATEEJA"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/earth_blue.png",
+   "ur": "اور اسی سے ایک بات سمجھ آتی ہے: ہمارا جسم زمین کے لیے بنا ہے۔ کشش ثقل ہماری دشمن نہیں، ہماری دوست ہے۔",
+   "cap": "And it teaches one thing: our body is built for Earth. Gravity isn't our enemy, it's our friend.",
+   "tag": "",
+   "sec": "NATEEJA"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/ali_tv.png",
+   "ur": "علی کہتا ہے: \"بھائی، میں پھر بھی خلا میں جاؤں گا۔ لیکن روز جم بھی کروں گا!\"",
+   "cap": "Ali: \"Bhai, I'll still go to space. But I'll hit the gym every day too!\"",
+   "tag": "AAP KI BAARI",
+   "sec": "AAP KI BAARI"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/endq.png",
+   "ur": "اب آپ بتائیں: اگر آپ ایک سال خلا میں رہیں، تو سب سے زیادہ کس چیز کی یاد آئے گی؟ کمنٹ میں لکھیں۔",
+   "cap": "Now you tell us: if you lived in space for a year, what would you miss most? Write it in the comments.",
+   "tag": "AAP KI BAARI",
+   "sec": "AAP KI BAARI"
+  },
+  {
+   "img": "/home/claude/work/hb01/img/endq.png",
+   "ur": "اور اسرارورس کو سبسکرائب ضرور کریں۔ اگلی کیس فائل میں ملتے ہیں!",
+   "cap": "And don't forget to subscribe to Asrarverse. See you in the next case file!",
+   "tag": "",
+   "sec": "AAP KI BAARI"
+  },
+  {
+   "card": "end",
+   "img": "/home/claude/work/hb01/img/earth_blue.png",
+   "dur": 7.0
+  }
+ ]
+}
