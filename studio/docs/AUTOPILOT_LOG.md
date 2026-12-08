@@ -14,3 +14,10 @@ Scheduled: S_gem1314 7 Dec 19:30 (456561493) · GE01 Geminids 7 Dec 20:00 (45023
 - Honest status: YPP (1,000 subs + 4,000 h or 10M Shorts views) is not reachable by 19 Dec at current pace; keep building the library + event Shorts.
 - 3–5 Dec daily runs were missed (session idle); 6 Dec Short slot missed. Workspace reset on 6 Dec wiped studio; rebuilt lean ffmpeg pipeline in this repo (studio/).
 - Dec budget: 9/20 used.
+
+## 8 Dec 2026 run (container replaced again overnight; SD hit HF rate limit → now runs offline from cache)
+- 7 Dec published: S_gem1314 LZUigrmLn-I, GE01 oBDuX4knjCM.
+- S_mars38 → 8 Dec 19:30 (458808014) · S_marsboil → 9 Dec 19:30 (458866115) · MA01 "Kya Insaan MARS Par Reh Sakta Hai?" 7:03 → Wed 9 Dec 20:00 (458865312). MA01 fact-check: 2 FIX + 5 SOFTEN applied; voice QC flags = digit artefacts.
+- 7 bad SD images in MA01 (monster, car, blanks) swapped to good existing art.
+- HB01 "Khala mein jism" (Fri 11 Dec): script + fact-check (0 FIX, 4 SOFTEN applied) + voice + QC done; 16 SD images generating.
+- Dec budget: 13/20 (+HB01 = 14). Remaining slots: Shorts 10–13 Dec, longs 14/16/18 — prioritise.
