@@ -21,3 +21,6 @@ Scheduled: S_gem1314 7 Dec 19:30 (456561493) · GE01 Geminids 7 Dec 20:00 (45023
 - 7 bad SD images in MA01 (monster, car, blanks) swapped to good existing art.
 - HB01 "Khala mein jism" (Fri 11 Dec): script + fact-check (0 FIX, 4 SOFTEN applied) + voice + QC done; 16 SD images generating.
 - Dec budget: 13/20 (+HB01 = 14). Remaining slots: Shorts 10–13 Dec, longs 14/16/18 — prioritise.
+- HB01 "Khala Mein Insani Jism Ka Kya Hota Hai?" 5:55 → Fri 11 Dec 20:00 (458917220). taller/muscles images swapped for spine diagram/treadmill.
+- NOTE: SD dies when run detached in background in this container → run anime_gen.py in the FOREGROUND (timeout ≤ 560 s per call, it resumes/skips existing files).
+- Dec budget now 14/20. Plan for remaining 6: Shorts 12 Dec + 13 Dec (Geminids peak reminders), longs Mon 14 / Wed 16 / Fri 18, +1 Short (e.g. 18 or 19 Dec).
