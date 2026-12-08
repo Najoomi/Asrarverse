@@ -1,0 +1,427 @@
+{
+ "slug": "MA01",
+ "mode": "long",
+ "workdir": "/home/claude/work/ma01/out",
+ "title": "MARIKH PAR GHAR?",
+ "sub": "Kya insaan Mars par reh sakta hai",
+ "next": "KHALA MEIN JISM",
+ "seed": 9,
+ "beats": [
+  {
+   "img": "/home/claude/work/ma01/img/night_mars.png",
+   "ur": "سردیوں کی ایک رات۔ علی دوربین سے آسمان میں ایک لال نقطہ دیکھ رہا ہے۔",
+   "cap": "A winter night. Ali is looking at a red dot in the sky through a telescope.",
+   "tag": "EK SAWAL",
+   "sec": ""
+  },
+  {
+   "img": "/home/claude/work/ma01/img/ali_scope.png",
+   "ur": "علی کہتا ہے: \"حمزہ بھائی، کیا ہم بڑے ہو کر مریخ پر جا کر رہ سکتے ہیں؟\"",
+   "cap": "Ali asks: \"Hamza bhai, when we grow up, can we go and live on Mars?\"",
+   "tag": "",
+   "sec": ""
+  },
+  {
+   "img": "/home/claude/work/ma01/img/hamza_think.png",
+   "ur": "حمزہ مسکراتا ہے: \"سوال بہت بڑا ہے، علی۔ چلو آج اس کی پوری کیس فائل کھولتے ہیں۔\"",
+   "cap": "Hamza smiles: \"That's a big question, Ali. Let's open the whole case file today.\"",
+   "tag": "",
+   "sec": ""
+  },
+  {
+   "img": "/home/claude/work/ma01/img/casefile.png",
+   "ur": "تو آج کا سوال: کیا انسان واقعی مریخ پر رہ سکتا ہے؟ اور اگر ہاں، تو قیمت کیا ہوگی؟",
+   "cap": "So today's question: can humans really live on Mars? And if yes, at what cost?",
+   "tag": "EK SAWAL",
+   "sec": ""
+  },
+  {
+   "card": "title",
+   "img": "/home/claude/work/ma01/img/mars_globe.png",
+   "dur": 4.0
+  },
+  {
+   "img": "/home/claude/work/ma01/img/mars_globe.png",
+   "ur": "مریخ ہمارے نظام شمسی کا چوتھا سیارہ ہے۔ اسے لال سیارہ کہتے ہیں۔",
+   "cap": "Mars is the fourth planet of our solar system. It's called the Red Planet.",
+   "tag": "LAAL SAYYARA",
+   "sec": "LAAL SAYYARA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/rust_soil.png",
+   "ur": "اس کا رنگ لال کیوں ہے؟ کیونکہ اس کی مٹی میں لوہا ہے، جو زنگ آلود ہو چکا ہے۔",
+   "cap": "Why is it red? Because its soil has iron in it that has rusted.",
+   "tag": "ZANG",
+   "sec": "LAAL SAYYARA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/mars_size.png",
+   "ur": "مریخ زمین سے چھوٹا ہے۔ اس کا قطر زمین کا تقریباً آدھا ہے۔",
+   "cap": "Mars is smaller than Earth. Its diameter is about half of Earth's.",
+   "tag": "ADHA",
+   "sec": "LAAL SAYYARA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/diagram_day.png",
+   "ur": "لیکن ایک بات بہت ملتی جلتی ہے: مریخ کا ایک دن تقریباً چوبیس گھنٹے اور چالیس منٹ کا ہوتا ہے۔",
+   "cap": "But one thing is very similar: a day on Mars is about twenty-four hours and forty minutes.",
+   "tag": "24 GHANTE 40 MIN",
+   "sec": "LAAL SAYYARA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/ali_happy.png",
+   "ur": "علی خوش ہو کر کہتا ہے: \"واہ! یعنی وہاں بھی صبح، دوپہر اور رات ہوگی!\"",
+   "cap": "Ali, happy: \"Wow! So there'll be morning, noon and night there too!\"",
+   "tag": "",
+   "sec": "LAAL SAYYARA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/hamza_think.png",
+   "ur": "حمزہ کہتا ہے: \"ہاں۔ لیکن باقی ہر چیز، ہمیں مارنے کی کوشش کرے گی۔\"",
+   "cap": "Hamza: \"Yes. But almost everything else there will try to kill us.\"",
+   "tag": "",
+   "sec": "LAAL SAYYARA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/diagram_distance.png",
+   "ur": "پہلا مسئلہ: فاصلہ۔ زمین اور مریخ دونوں سورج کے گرد گھومتے ہیں، اس لیے ان کا فاصلہ بدلتا رہتا ہے۔",
+   "cap": "Problem one: distance. Earth and Mars both orbit the Sun, so the distance between them keeps changing.",
+   "tag": "SAFAR",
+   "sec": "SAFAR"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/diagram_distance.png",
+   "ur": "کبھی یہ تقریباً ساڑھے پانچ کروڑ کلومیٹر ہوتا ہے، اور کبھی چالیس کروڑ کلومیٹر تک۔",
+   "cap": "Sometimes it's about fifty-five million kilometres, and sometimes up to four hundred million.",
+   "tag": "5.5–40 KAROR KM",
+   "sec": "SAFAR"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/rocket_launch.png",
+   "ur": "اس لیے مریخ کا سفر ہر وقت نہیں ہو سکتا۔ سب سے اچھا موقع تقریباً ہر چھبیس مہینے میں ایک بار آتا ہے۔",
+   "cap": "So you can't fly to Mars any time. The best window comes about once every twenty-six months.",
+   "tag": "26 MAHINE",
+   "sec": "SAFAR"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/ship_space.png",
+   "ur": "اور سفر کتنا لمبا؟ آج کی ٹیکنالوجی سے، تقریباً چھ سے نو مہینے۔ صرف جانے میں!",
+   "cap": "And how long is the trip? With today's technology, about six to nine months. Just one way!",
+   "tag": "6–9 MAHINE",
+   "sec": "SAFAR"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/ship_space.png",
+   "ur": "اور واپسی کا اگلا اچھا موقع بھی کئی مہینوں بعد آتا ہے۔ یعنی پورا مشن دو سال سے زیادہ بھی ہو سکتا ہے۔",
+   "cap": "And the next good window to return comes many months later. A full mission could take more than two years.",
+   "tag": "WAPSI?",
+   "sec": "SAFAR"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/ali_question.png",
+   "ur": "علی پوچھتا ہے: \"تو اگر وہاں کوئی بیمار ہو جائے تو؟\"",
+   "cap": "Ali asks: \"So what if someone gets sick there?\"",
+   "tag": "",
+   "sec": "SAFAR"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/hamza_think.png",
+   "ur": "حمزہ کہتا ہے: \"یہی تو بات ہے۔ کوئی ایمبولینس نہیں، کوئی ہسپتال نہیں۔ زمین سے مدد مہینوں دور ہوگی۔\"",
+   "cap": "Hamza: \"That's exactly it. No ambulance, no hospital. Help from Earth would be months away.\"",
+   "tag": "",
+   "sec": "SAFAR"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/radio_signal.png",
+   "ur": "بلکہ ایک ریڈیو پیغام کو بھی زمین سے مریخ تک پہنچنے میں تین سے بائیس منٹ لگتے ہیں۔ فون پر سیدھی بات بھی نہیں ہو سکتی۔",
+   "cap": "Even a radio message takes three to twenty-two minutes to get from Earth to Mars. You can't even have a live phone call.",
+   "tag": "3–22 MINUTE",
+   "sec": "SAFAR"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/mars_sky.png",
+   "ur": "دوسرا مسئلہ: ہوا۔ مریخ کی ہوا بہت پتلی ہے۔ زمین کے مقابلے میں ایک فیصد سے بھی کم دباؤ۔",
+   "cap": "Problem two: air. Mars' air is very thin. Less than one percent of Earth's pressure.",
+   "tag": "HAWA",
+   "sec": "HAWA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/diagram_air.png",
+   "ur": "اور اس پتلی ہوا میں بھی تقریباً پچانوے فیصد کاربن ڈائی آکسائیڈ ہے۔ سانس لینے کے لیے آکسیجن نہ ہونے کے برابر۔",
+   "cap": "And even this thin air is about ninety-five percent carbon dioxide. Almost no oxygen to breathe.",
+   "tag": "95% CO2",
+   "sec": "HAWA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/astronaut_suit.png",
+   "ur": "اتنا کم دباؤ کہ بغیر سوٹ کے، آپ کے منہ کا لعاب اور آنکھوں کا پانی ابلنے لگے گا۔ اور آپ چند سیکنڈ میں بے ہوش ہو جائیں گے۔",
+   "cap": "The pressure is so low that without a suit, the water in your mouth and eyes would start to boil. And you'd pass out within seconds.",
+   "tag": "SUIT ZAROORI",
+   "sec": "HAWA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/ali_shock.png",
+   "ur": "علی ڈر کر کہتا ہے: \"ابلنے لگے گا؟ لیکن وہاں تو بہت ٹھنڈ ہے!\"",
+   "cap": "Ali, alarmed: \"Boil? But it's freezing there!\"",
+   "tag": "",
+   "sec": "HAWA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/diagram_boil.png",
+   "ur": "حمزہ سمجھاتا ہے: \"پانی کا ابلنا صرف گرمی سے نہیں، دباؤ سے بھی جڑا ہے۔ دباؤ بہت کم ہو تو پانی بہت کم درجہ حرارت پر ابلنے لگتا ہے، ہمارے جسم کی گرمی پر بھی۔\"",
+   "cap": "Hamza explains: \"Boiling isn't only about heat, it's also about pressure. When pressure is very low, water boils at a much lower temperature, even at body temperature.\"",
+   "tag": "KAM DABAO",
+   "sec": "HAWA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/everest.png",
+   "ur": "اسی لیے اونچے پہاڑوں پر پانی کم درجہ حرارت پر ابل جاتا ہے، اس لیے چائے اتنی گرم نہیں ہوتی۔ مریخ پر یہ اثر کہیں زیادہ ہے۔",
+   "cap": "That's why on high mountains water boils at a lower temperature, so tea never gets as hot. On Mars that effect is far stronger.",
+   "tag": "EVEREST",
+   "sec": "HAWA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/frozen_mars.png",
+   "ur": "تیسرا مسئلہ: سردی۔ مریخ سورج سے زمین کے مقابلے میں تقریباً ڈیڑھ گنا دور ہے۔",
+   "cap": "Problem three: cold. Mars is about one and a half times farther from the Sun than Earth.",
+   "tag": "SARDI",
+   "sec": "SARDI"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/diagram_temp.png",
+   "ur": "وہاں کا اوسط درجہ حرارت تقریباً منفی ساٹھ ڈگری ہے۔ قطبوں پر سردیوں میں اس سے بھی بہت نیچے۔",
+   "cap": "Its average temperature is about minus sixty degrees. At the poles in winter, far lower.",
+   "tag": "≈ -60°C",
+   "sec": "SARDI"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/frozen_mars.png",
+   "ur": "خط استوا پر گرمیوں کی دوپہر کبھی کبھی ہلکی سی گرم ہو جاتی ہے۔ لیکن رات کو پھر شدید سردی۔",
+   "cap": "At the equator on a summer afternoon it can get mildly warm. But at night it's bitterly cold again.",
+   "tag": "DIN AUR RAAT",
+   "sec": "SARDI"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/radiation.png",
+   "ur": "چوتھا اور سب سے خاموش خطرہ: ریڈی ایشن۔",
+   "cap": "Problem four, and the quietest danger: radiation.",
+   "tag": "RADIATION",
+   "sec": "RADIATION"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/earth_shield.png",
+   "ur": "زمین کے گرد ایک مقناطیسی ڈھال ہے، اور موٹی ہوا بھی۔ یہ دونوں ہمیں سورج اور خلا کی خطرناک شعاعوں سے بچاتی ہیں۔",
+   "cap": "Earth has a magnetic shield and a thick atmosphere. Together they protect us from dangerous rays from the Sun and deep space.",
+   "tag": "DHAAL",
+   "sec": "RADIATION"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/mars_noshield.png",
+   "ur": "مریخ کے پاس ایسی پوری ڈھال نہیں۔ اور ہوا بھی پتلی ہے۔ اس لیے سطح پر ریڈی ایشن زمین سے کہیں زیادہ ہے۔",
+   "cap": "Mars has no such global shield, and its air is thin. So radiation on the surface is much higher than on Earth.",
+   "tag": "DHAAL NAHI",
+   "sec": "RADIATION"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/rover_rad.png",
+   "ur": "ناسا کے روور کیوریوسٹی نے راستے میں اور مریخ کی سطح پر ریڈی ایشن ناپی۔ نتیجہ: لمبے مشن میں کینسر کا خطرہ بڑھ جاتا ہے۔",
+   "cap": "NASA's Curiosity rover measured radiation on the way and on the surface. The result: long missions raise cancer risk.",
+   "tag": "CURIOSITY",
+   "sec": "RADIATION"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/underground_base.png",
+   "ur": "اسی لیے کئی منصوبوں میں گھر زمین کے نیچے، یا مٹی کی موٹی تہوں کے نیچے بنانے کی بات ہوتی ہے۔",
+   "cap": "That's why many plans talk about building homes underground, or under thick layers of soil.",
+   "tag": "ZAMEEN KE NEECHE",
+   "sec": "RADIATION"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/dust_storm.png",
+   "ur": "پانچواں مسئلہ: گرد۔ مریخ پر کبھی کبھی ایسے گرد کے طوفان آتے ہیں جو پورے سیارے کو ڈھک لیتے ہیں۔",
+   "cap": "Problem five: dust. Mars sometimes has dust storms that cover the whole planet.",
+   "tag": "TOOFAN",
+   "sec": "GARD"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/solar_rover.png",
+   "ur": "دو ہزار اٹھارہ میں ایسے ہی ایک طوفان نے سورج کی روشنی روک دی، اور ناسا کا روور اپرچونٹی ہمیشہ کے لیے خاموش ہو گیا۔",
+   "cap": "In 2018, a storm like that blocked the sunlight, and NASA's Opportunity rover went silent forever.",
+   "tag": "2018",
+   "sec": "GARD"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/rust_soil.png",
+   "ur": "اور مریخ کی مٹی میں پرکلوریٹ نام کے کیمیکل بھی ہیں، جو انسانوں کے لیے نقصان دہ ہیں۔ یعنی کھیتی سے پہلے مٹی صاف کرنی ہوگی۔",
+   "cap": "And Mars' soil has chemicals called perchlorates, which are harmful to humans. So the soil must be cleaned before farming.",
+   "tag": "ZEHREELI MITTI",
+   "sec": "GARD"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/diagram_gravity.png",
+   "ur": "چھٹا مسئلہ: کشش ثقل۔ مریخ پر آپ کا وزن زمین کے مقابلے میں تقریباً اڑتیس فیصد ہوگا۔",
+   "cap": "Problem six: gravity. On Mars you'd weigh about thirty-eight percent of your Earth weight.",
+   "tag": "38%",
+   "sec": "GRAVITY"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/ali_jump.png",
+   "ur": "علی ہنستا ہے: \"یعنی میں وہاں بہت اونچی چھلانگ لگا سکوں گا!\"",
+   "cap": "Ali laughs: \"So I'd be able to jump really high there!\"",
+   "tag": "",
+   "sec": "GRAVITY"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/space_station.png",
+   "ur": "حمزہ کہتا ہے: \"ہاں، لیکن خلا میں رہنے والے خلابازوں کی ہڈیاں اور پٹھے کمزور ہونے لگتے ہیں۔\"",
+   "cap": "Hamza: \"Yes, but astronauts who live in space start losing bone and muscle.\"",
+   "tag": "HADDIYAN",
+   "sec": "GRAVITY"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/space_station.png",
+   "ur": "مریخ کی کم کشش ثقل میں سالوں رہنے کا جسم پر کیا اثر ہوگا؟ سچ یہ ہے کہ ابھی کسی کو پکا نہیں پتا۔",
+   "cap": "What would years in Mars' low gravity do to the body? The honest answer: nobody knows for sure yet.",
+   "tag": "ANJAAN",
+   "sec": "GRAVITY"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/ali_question.png",
+   "ur": "علی اداس ہو کر کہتا ہے: \"تو پھر مریخ پر رہنا ناممکن ہے؟\"",
+   "cap": "Ali, a bit sad: \"So living on Mars is impossible?\"",
+   "tag": "UMEED?",
+   "sec": "UMEED"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/hamza_think.png",
+   "ur": "حمزہ کہتا ہے: \"ناممکن نہیں، بہت مشکل۔ اور سائنسدان ایک ایک مسئلے پر کام کر رہے ہیں۔\"",
+   "cap": "Hamza: \"Not impossible. Very hard. And scientists are working on each problem one by one.\"",
+   "tag": "UMEED",
+   "sec": "UMEED"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/ice_poles.png",
+   "ur": "سب سے اچھی خبر: مریخ پر پانی ہے۔ زیادہ تر برف کی شکل میں، قطبوں پر اور سطح کے نیچے۔",
+   "cap": "The best news: Mars has water. Mostly as ice, at the poles and under the surface.",
+   "tag": "PAANI",
+   "sec": "UMEED"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/ice_poles.png",
+   "ur": "برف کو پگھلا کر پینے کا پانی بن سکتا ہے۔ اور پانی کو توڑ کر آکسیجن اور راکٹ کا ایندھن بھی۔",
+   "cap": "Melted ice can become drinking water. And water can be split into oxygen and rocket fuel.",
+   "tag": "",
+   "sec": "UMEED"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/moxie.png",
+   "ur": "دو ہزار اکیس میں ناسا کے روور پرسیویرنس پر سوار ایک چھوٹی مشین مریخ پر اتری، جس کا نام تھا موکسی۔",
+   "cap": "In 2021, a small machine named MOXIE landed on Mars aboard NASA's Perseverance rover.",
+   "tag": "MOXIE",
+   "sec": "UMEED"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/moxie.png",
+   "ur": "موکسی نے مریخ کی کاربن ڈائی آکسائیڈ سے آکسیجن بنا کر دکھائی۔ تھوڑی سی، لیکن کسی دوسرے سیارے پر آکسیجن بنانے کا یہ پہلا موقع تھا۔",
+   "cap": "MOXIE made oxygen out of Martian carbon dioxide. Only a little, but it was the first time oxygen had ever been made on another planet.",
+   "tag": "CO2 → O2",
+   "sec": "UMEED"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/helicopter.png",
+   "ur": "اور اسی مشن کے ساتھ ایک چھوٹا ہیلی کاپٹر، انجینیوٹی، کسی دوسرے سیارے پر اپنی طاقت سے، کنٹرول کے ساتھ اڑنے والی پہلی مشین بنا۔",
+   "cap": "And with the same mission, a little helicopter, Ingenuity, became the first aircraft to make a powered, controlled flight on another planet.",
+   "tag": "INGENUITY",
+   "sec": "UMEED"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/asia_missions.png",
+   "ur": "مریخ تک صرف امریکہ نہیں پہنچا۔ انڈیا کا منگل یان، متحدہ عرب امارات کا ہوپ، اور چین کا تیان وین ون بھی وہاں پہنچ چکے ہیں۔",
+   "cap": "It's not only America. India's Mangalyaan, the UAE's Hope, and China's Tianwen-1 have also reached Mars.",
+   "tag": "ASIA BHI",
+   "sec": "UMEED"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/greenhouse.png",
+   "ur": "سائنسدان زمین پر گرین ہاؤس میں ایسے تجربے بھی کر رہے ہیں کہ مریخ جیسی مٹی میں پودے کیسے اگائے جائیں۔",
+   "cap": "Scientists on Earth are also testing how to grow plants in Mars-like soil inside greenhouses.",
+   "tag": "KHETI",
+   "sec": "UMEED"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/mars_base.png",
+   "ur": "تو مریخ پر پہلا گھر کیسا ہوگا؟ شاید ایک بند، دباؤ والا کمرہ، مٹی کی موٹی تہ کے نیچے۔",
+   "cap": "So what would the first home on Mars look like? Probably a sealed, pressurised room under a thick layer of soil.",
+   "tag": "PEHLA GHAR",
+   "sec": "PEHLA GHAR"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/mars_base.png",
+   "ur": "جس میں ہوا مشینیں بنائیں، پانی برف سے آئے، اور کھانا بند کھیتوں میں اگے۔",
+   "cap": "Where machines make the air, water comes from ice, and food grows in sealed farms.",
+   "tag": "",
+   "sec": "PEHLA GHAR"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/window_earth.png",
+   "ur": "اور کھڑکی سے آسمان میں ایک چھوٹا سا نیلا نقطہ دکھے گا۔ ہماری زمین۔",
+   "cap": "And through the window, a tiny blue dot in the sky. Our Earth.",
+   "tag": "ZAMEEN",
+   "sec": "PEHLA GHAR"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/hamza_think.png",
+   "ur": "حمزہ کہتا ہے: \"اب تک کوئی انسان مریخ پر نہیں گیا۔ کئی ایجنسیاں اور کمپنیاں اگلی دہائیوں کے منصوبے بنا رہی ہیں، لیکن پکی تاریخ کوئی نہیں۔\"",
+   "cap": "Hamza: \"No human has been to Mars yet. Several agencies and companies are planning for the coming decades, but there's no fixed date.\"",
+   "tag": "KAB?",
+   "sec": "PEHLA GHAR"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/earth_blue.png",
+   "ur": "تو کیس فائل کا نتیجہ: کیا انسان مریخ پر رہ سکتا ہے؟ شاید۔ لیکن آسانی سے نہیں۔",
+   "cap": "So, the case file verdict: can humans live on Mars? Maybe. But not easily.",
+   "tag": "NATEEJA",
+   "sec": "NATEEJA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/diagram_compare.png",
+   "ur": "پتلی ہوا، شدید سردی، ریڈی ایشن، گرد کے طوفان، کم کشش ثقل، اور مہینوں کا فاصلہ۔",
+   "cap": "Thin air, deep cold, radiation, dust storms, low gravity, and months of distance.",
+   "tag": "FARQ",
+   "sec": "NATEEJA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/earth_blue.png",
+   "ur": "اور ایک بات صاف ہو جاتی ہے: پورے نظام شمسی میں ہماری زمین جیسا گھر کہیں اور نہیں۔ اس کی حفاظت ہمارا کام ہے۔",
+   "cap": "And one thing becomes clear: in the whole solar system, there's no home like Earth. Looking after it is our job.",
+   "tag": "ZAMEEN",
+   "sec": "NATEEJA"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/ali_scope.png",
+   "ur": "علی دوبارہ دوربین میں دیکھتا ہے: \"بھائی، میں پھر بھی جاؤں گا۔ لیکن واپسی کا ٹکٹ لے کر!\"",
+   "cap": "Ali looks through the telescope again: \"Bhai, I'll still go. But with a return ticket!\"",
+   "tag": "AAP KI BAARI",
+   "sec": "AAP KI BAARI"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/endq.png",
+   "ur": "اب آپ بتائیں: اگر آپ کو مریخ جانے کا ٹکٹ ملے، لیکن دو سال کے لیے، تو کیا آپ جائیں گے؟ کمنٹ میں لکھیں۔",
+   "cap": "Now you tell us: if you got a ticket to Mars, but for two years, would you go? Write it in the comments.",
+   "tag": "AAP KI BAARI",
+   "sec": "AAP KI BAARI"
+  },
+  {
+   "img": "/home/claude/work/ma01/img/endq.png",
+   "ur": "اور اگلی کیس فائل میں: خلا میں انسانی جسم کے ساتھ کیا ہوتا ہے؟ اسرارورس کو سبسکرائب ضرور کریں۔",
+   "cap": "And in the next case file: what happens to the human body in space? Don't forget to subscribe to Asrarverse.",
+   "tag": "",
+   "sec": "AAP KI BAARI"
+  },
+  {
+   "card": "end",
+   "img": "/home/claude/work/ma01/img/earth_blue.png",
+   "dur": 7.0
+  }
+ ]
+}
