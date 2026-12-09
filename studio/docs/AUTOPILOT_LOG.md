@@ -24,3 +24,9 @@ Scheduled: S_gem1314 7 Dec 19:30 (456561493) · GE01 Geminids 7 Dec 20:00 (45023
 - HB01 "Khala Mein Insani Jism Ka Kya Hota Hai?" 5:55 → Fri 11 Dec 20:00 (458917220). taller/muscles images swapped for spine diagram/treadmill.
 - NOTE: SD dies when run detached in background in this container → run anime_gen.py in the FOREGROUND (timeout ≤ 560 s per call, it resumes/skips existing files).
 - Dec budget now 14/20. Plan for remaining 6: Shorts 12 Dec + 13 Dec (Geminids peak reminders), longs Mon 14 / Wed 16 / Fri 18, +1 Short (e.g. 18 or 19 Dec).
+
+## 10 Dec 2026 run
+- 8–9 Dec published: S_mars38 cfinlq9ksps, S_marsboil B9g7vZPi_Cc, MA01 cxybflVYJws.
+- Scheduled: S_gem12 12 Dec 19:30 (461488792) · S_gem13 13 Dec 19:30 (461488836) · MO01 "Chaand Ufaq Par BADA Kyun Lagta Hai? + Supermoon 24 Dec 2026" 5:02 → Mon 14 Dec 20:00 (461549394).
+- MO01 fact-check: 1 FIX (24 Dec = closest full Moon of 2026, 06:28 PKT, ~356,740 km) + 7 SOFTEN applied. Moonrise 23 Dec before sunset / 24 Dec ~15–20 min after, ENE.
+- Dec budget: 17/20. Remaining 3: long Wed 16, long Fri 18, +1 (Supermoon reminder Short ~23 Dec belongs to the next month's budget? no — December; keep 1 slot for 23 Dec Supermoon Short).
