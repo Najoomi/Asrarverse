@@ -1,0 +1,301 @@
+{
+ "slug": "MO01",
+ "mode": "long",
+ "workdir": "/home/claude/work/mo01/out",
+ "title": "CHAAND KA DHOKA",
+ "sub": "Ufaq par chaand bada kyun? + Supermoon 24 Dec",
+ "next": "JALD AA RAHI HAI",
+ "seed": 14,
+ "beats": [
+  {
+   "img": "/home/claude/work/mo01/img/ali_moon.png",
+   "ur": "شام کا وقت۔ شہر کی چھتوں کے پیچھے سے ایک بہت بڑا، نارنجی چاند نکل رہا ہے۔",
+   "cap": "Evening. A huge orange Moon is rising behind the city rooftops.",
+   "tag": "EK SAWAL",
+   "sec": ""
+  },
+  {
+   "img": "/home/claude/work/mo01/img/ali_moon.png",
+   "ur": "علی حیران ہو کر کہتا ہے: \"بھائی! آج چاند اتنا بڑا کیوں ہے؟\"",
+   "cap": "Ali, amazed: \"Bhai! Why is the Moon so big today?\"",
+   "tag": "",
+   "sec": ""
+  },
+  {
+   "img": "/home/claude/work/mo01/img/hamza_think.png",
+   "ur": "حمزہ مسکراتا ہے: \"علی، چاند بڑا نہیں ہوا۔ تمہارا دماغ تمہیں دھوکا دے رہا ہے۔ اور میں ابھی ثابت کرتا ہوں۔\"",
+   "cap": "Hamza smiles: \"Ali, the Moon didn't get bigger. Your brain is fooling you. And I'll prove it right now.\"",
+   "tag": "DHOKA",
+   "sec": ""
+  },
+  {
+   "img": "/home/claude/work/mo01/img/casefile.png",
+   "ur": "تو آج کا سوال: افق پر چاند بڑا کیوں لگتا ہے؟ اور سپر مون واقعی کتنا بڑا ہوتا ہے؟",
+   "cap": "So today's question: why does the Moon look bigger near the horizon? And how big is a supermoon, really?",
+   "tag": "EK SAWAL",
+   "sec": ""
+  },
+  {
+   "card": "title",
+   "img": "/home/claude/work/mo01/img/ali_moon.png",
+   "dur": 4.0
+  },
+  {
+   "img": "/home/claude/work/mo01/img/thumb_test.png",
+   "ur": "حمزہ کہتا ہے: \"اپنا بازو پورا سیدھا کرو، اور انگوٹھے کے ناخن سے چاند کو ڈھکو۔\"",
+   "cap": "Hamza: \"Stretch your arm out straight, and cover the Moon with your thumbnail.\"",
+   "tag": "ANGOOTHA TEST",
+   "sec": "ANGOOTHA TEST"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/thumb_test.png",
+   "ur": "علی ایسا کرتا ہے۔ چاند آسانی سے ناخن کے پیچھے چھپ جاتا ہے۔",
+   "cap": "Ali does it. The Moon hides easily behind his nail.",
+   "tag": "",
+   "sec": "ANGOOTHA TEST"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/diagram_angle.png",
+   "ur": "تین گھنٹے بعد، جب چاند آسمان میں کافی اوپر آ جاتا ہے، وہ دوبارہ یہی کرتا ہے۔ ناخن پھر بھی اسے پورا ڈھک لیتا ہے۔",
+   "cap": "Three hours later, when the Moon is much higher in the sky, he does it again. The nail still covers it completely.",
+   "tag": "TEEN GHANTE BAAD",
+   "sec": "ANGOOTHA TEST"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/diagram_angle.png",
+   "ur": "یعنی چاند کا ظاہری سائز وہی رہتا ہے۔ آسمان میں تقریباً آدھا ڈگری۔ چاہے افق پر ہو یا سر کے اوپر۔",
+   "cap": "So the Moon's apparent size stays the same: about half a degree of sky, whether at the horizon or overhead.",
+   "tag": "½ DEGREE",
+   "sec": "ANGOOTHA TEST"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/phone_photo.png",
+   "ur": "کیمرہ بھی یہی بتاتا ہے۔ ایک ہی زوم پر لی گئی دونوں تصویروں میں چاند تقریباً برابر ہوتا ہے۔",
+   "cap": "The camera says the same. In two photos at the same zoom, the Moon is about the same size.",
+   "tag": "CAMERA",
+   "sec": "ANGOOTHA TEST"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/diagram_angle.png",
+   "ur": "بلکہ ایک دلچسپ بات: افق والا چاند ہم سے تھوڑا سا زیادہ دور ہوتا ہے، اس لیے اصل میں ذرا سا چھوٹا ہوتا ہے!",
+   "cap": "In fact, here's a twist: the horizon Moon is slightly farther from us, so it's actually a tiny bit smaller!",
+   "tag": "ULTA!",
+   "sec": "ANGOOTHA TEST"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/ali_shock.png",
+   "ur": "علی کہتا ہے: \"یعنی میری آنکھیں جھوٹ بول رہی ہیں؟\"",
+   "cap": "Ali: \"So my eyes are lying?\"",
+   "tag": "",
+   "sec": "ANGOOTHA TEST"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/hamza_think.png",
+   "ur": "حمزہ کہتا ہے: \"آنکھیں نہیں، دماغ۔ اسے مون الیوژن، یعنی چاند کا فریب نظر کہتے ہیں۔\"",
+   "cap": "Hamza: \"Not your eyes, your brain. It's called the Moon illusion.\"",
+   "tag": "MOON ILLUSION",
+   "sec": "MOON ILLUSION"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/ancient_astronomer.png",
+   "ur": "یہ سوال ہزاروں سال پرانا ہے۔ قدیم یونانی اور عرب سائنسدانوں نے بھی اس پر لکھا۔",
+   "cap": "This question is thousands of years old. Ancient Greek and Arab scholars wrote about it too.",
+   "tag": "HAZAARON SAAL",
+   "sec": "MOON ILLUSION"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/ancient_astronomer.png",
+   "ur": "مشہور سائنسدان ابن الہیثم نے تقریباً ایک ہزار سال پہلے کہا کہ یہ دماغ کا اندازہ ہے، آنکھ کا نہیں۔",
+   "cap": "The famous scientist Ibn al-Haytham said about a thousand years ago that it's the brain's judgement, not the eye.",
+   "tag": "IBN AL-HAYTHAM",
+   "sec": "MOON ILLUSION"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/diagram_ponzo.png",
+   "ur": "ایک خیال یہ ہے: افق پر چاند کے ساتھ درخت، عمارتیں اور پہاڑ ہوتے ہیں۔ دماغ ان سے موازنہ کر کے چاند کو بڑا سمجھتا ہے۔",
+   "cap": "One idea: at the horizon, the Moon sits next to trees, buildings and hills. The brain compares and judges it as big.",
+   "tag": "MUQABLA",
+   "sec": "MOON ILLUSION"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/diagram_ponzo.png",
+   "ur": "یہ اس تصویر جیسا ہے: دو بالکل برابر لکیریں، لیکن پس منظر کی وجہ سے ایک بڑی لگتی ہے۔",
+   "cap": "It's like this picture: two exactly equal lines, but because of the background, one looks bigger.",
+   "tag": "",
+   "sec": "MOON ILLUSION"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/diagram_dome.png",
+   "ur": "دوسرا خیال: ہمارا دماغ آسمان کو ایک گنبد نہیں، بلکہ چپٹی چھت سمجھتا ہے۔ افق والا حصہ دور لگتا ہے۔",
+   "cap": "A second idea: our brain sees the sky not as a dome but as a flattened ceiling. The horizon part feels far away.",
+   "tag": "CHAPTA AASMAN",
+   "sec": "MOON ILLUSION"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/diagram_dome.png",
+   "ur": "اور جب کوئی چیز دور لگے لیکن آنکھ میں اتنی ہی بڑی ہو، تو دماغ کہتا ہے: یہ ضرور بہت بڑی ہوگی!",
+   "cap": "And when something feels far but looks just as big in the eye, the brain says: it must be huge!",
+   "tag": "",
+   "sec": "MOON ILLUSION"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/question_board.png",
+   "ur": "سچ بات یہ ہے کہ سائنسدان آج بھی پوری طرح متفق نہیں۔ شاید کئی وجوہات مل کر یہ فریب بناتی ہیں۔",
+   "cap": "The honest truth: scientists still don't fully agree. Maybe several causes work together.",
+   "tag": "BAHAS JAARI",
+   "sec": "MOON ILLUSION"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/orange_moon_fix.png",
+   "ur": "اور چاند نارنجی کیوں لگتا ہے؟ کیونکہ افق کی طرف روشنی کو ہوا کی بہت موٹی تہ سے گزرنا پڑتا ہے۔",
+   "cap": "And why does the Moon look orange? Because near the horizon, light has to pass through a much thicker layer of air.",
+   "tag": "NARANJI KYUN?",
+   "sec": "RANG AUR SHAKAL"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/orange_moon_fix.png",
+   "ur": "ہوا نیلی روشنی کو زیادہ بکھیرتی ہے۔ باقی بچتی ہے لال اور نارنجی روشنی۔ بالکل غروب آفتاب کی طرح۔",
+   "cap": "Air scatters blue light more. What's left is red and orange light. Just like a sunset.",
+   "tag": "",
+   "sec": "RANG AUR SHAKAL"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/squashed_fix.png",
+   "ur": "اور کبھی کبھی افق والا چاند اوپر نیچے سے تھوڑا پچکا ہوا بھی لگتا ہے۔ یہ ہوا میں روشنی کے مڑنے کی وجہ سے ہے۔",
+   "cap": "And sometimes the horizon Moon looks slightly squashed top to bottom. That's because light bends in the air.",
+   "tag": "PICHKA HUA",
+   "sec": "RANG AUR SHAKAL"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/diagram_orbit.png",
+   "ur": "اب سپر مون۔ یہ فریب نہیں، حقیقت ہے۔ چاند زمین کے گرد بالکل گول نہیں، بلکہ بیضوی راستے پر گھومتا ہے۔",
+   "cap": "Now the supermoon. This one isn't an illusion, it's real. The Moon doesn't circle Earth perfectly; its path is an oval.",
+   "tag": "SUPERMOON",
+   "sec": "SUPERMOON"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/diagram_orbit.png",
+   "ur": "کبھی یہ تقریباً تین لاکھ ساٹھ ہزار کلومیٹر قریب آتا ہے، اور کبھی چار لاکھ کلومیٹر سے بھی زیادہ دور چلا جاتا ہے۔",
+   "cap": "Sometimes it comes as close as about three hundred sixty thousand kilometres, and sometimes moves out to more than four hundred thousand.",
+   "tag": "3.6 vs 4+ LAKH KM",
+   "sec": "SUPERMOON"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/diagram_size.png",
+   "ur": "جب پورا چاند قریب والے حصے میں ہو، تو اسے سپر مون کہتے ہیں۔ سب سے دور والے چاند کے مقابلے میں تقریباً چودہ فیصد بڑا، اور تقریباً تیس فیصد زیادہ روشن۔",
+   "cap": "When a full Moon happens near the close point, it's called a supermoon. Compared with the farthest full Moon, about fourteen percent bigger and about thirty percent brighter.",
+   "tag": "~14% · ~30%",
+   "sec": "SUPERMOON"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/ali_question.png",
+   "ur": "علی پوچھتا ہے: \"تو کیا میں سپر مون کو فوراً پہچان لوں گا؟\"",
+   "cap": "Ali asks: \"So will I recognise a supermoon right away?\"",
+   "tag": "",
+   "sec": "SUPERMOON"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/hamza_think.png",
+   "ur": "حمزہ کہتا ہے: \"سچ کہوں تو مشکل ہے۔ آسمان میں کوئی پیمانہ نہیں ہوتا۔ ہاں، روشنی کا فرق کچھ لوگ محسوس کر لیتے ہیں۔\"",
+   "cap": "Hamza: \"Honestly, it's hard. There's no ruler in the sky. Some people do notice the extra brightness.\"",
+   "tag": "SACH",
+   "sec": "SUPERMOON"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/calendar_moon.png",
+   "ur": "اور اب کام کی بات۔ چوبیس دسمبر دو ہزار چھبیس کا پورا چاند ایک سپر مون ہوگا، پورے سال کا سب سے قریب پورا چاند۔",
+   "cap": "Now the useful part. The full Moon of 24 December 2026 will be a supermoon, the closest full Moon of the whole year.",
+   "tag": "24 DEC",
+   "sec": "24 DECEMBER"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/ali_moon.png",
+   "ur": "تو تئیس اور چوبیس دسمبر کی شام، سورج ڈوبنے کے آس پاس، مشرق کی طرف، تھوڑا بائیں، شمال مشرق کی جانب، چاند نکلتا دیکھیں۔",
+   "cap": "So on the evenings of 23 and 24 December, around sunset, look east, slightly to the left towards the north-east, as the Moon rises.",
+   "tag": "CHAND RAAT",
+   "sec": "24 DECEMBER"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/thumb_test.png",
+   "ur": "اور یہ تجربہ کریں: چاند نکلتے وقت انگوٹھے سے ناپیں، اور پھر دو تین گھنٹے بعد۔ خود دیکھیں کہ دماغ کیسے دھوکا دیتا ہے۔",
+   "cap": "And try the experiment: measure it with your thumb at moonrise, and again two or three hours later. See for yourself how the brain gets fooled.",
+   "tag": "TAJURBA",
+   "sec": "24 DECEMBER"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/phone_photo.png",
+   "ur": "اگر تصویر لینی ہو، تو چاند کو کسی عمارت یا درخت کے ساتھ لیں۔ موبائل کی تصویر میں اکیلا چاند اکثر بہت چھوٹا لگتا ہے۔",
+   "cap": "If you want a photo, include a building or a tree. In phone photos, a Moon alone usually looks tiny.",
+   "tag": "PHOTO TIP",
+   "sec": "24 DECEMBER"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/tide_beach.png",
+   "ur": "سپر مون کا ایک اور اثر: سمندر میں جوار بھاٹا تھوڑا زیادہ ہوتا ہے۔ کیونکہ قریب چاند کی کشش ذرا زیادہ لگتی ہے۔",
+   "cap": "Another supermoon effect: ocean tides run a little higher, because the closer Moon pulls slightly harder.",
+   "tag": "JWAR BHATA",
+   "sec": "JWAR BHATA AUR LASER"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/laser_moon.png",
+   "ur": "اور ایک حیران کن حقیقت: چاند ہر سال ہم سے تقریباً پونے چار سینٹی میٹر دور ہو رہا ہے۔ یہ لیزر سے ناپا جاتا ہے۔",
+   "cap": "And a surprising fact: the Moon is moving away from us by about 3.8 centimetres every year. It is measured with lasers.",
+   "tag": "3.8 CM",
+   "sec": "JWAR BHATA AUR LASER"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/laser_moon.png",
+   "ur": "اپالو مشن کے خلابازوں نے چاند پر خاص شیشے رکھے تھے۔ زمین سے لیزر ان پر مار کر واپس آنے کا وقت ناپا جاتا ہے۔",
+   "cap": "Apollo astronauts left special reflectors on the Moon. Lasers from Earth bounce off them, and the return time is measured.",
+   "tag": "APOLLO",
+   "sec": "JWAR BHATA AUR LASER"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/ali_happy.png",
+   "ur": "علی کہتا ہے: \"یعنی کروڑوں سال میں چاند اور بھی چھوٹا لگے گا!\"",
+   "cap": "Ali: \"So in hundreds of millions of years, the Moon will look even smaller!\"",
+   "tag": "",
+   "sec": "JWAR BHATA AUR LASER"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/diagram_angle.png",
+   "ur": "تو کیس فائل کا نتیجہ: افق پر بڑا چاند ایک فریب نظر ہے۔ چاند وہی ہے، دماغ کا اندازہ بدلتا ہے۔",
+   "cap": "So, the case file verdict: the big horizon Moon is an illusion. The Moon stays the same; the brain's judgement changes.",
+   "tag": "NATEEJA",
+   "sec": "NATEEJA"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/diagram_size.png",
+   "ur": "لیکن سپر مون حقیقی ہے۔ تھوڑا بڑا، اور تھوڑا زیادہ روشن۔ اور چوبیس دسمبر کو آپ خود دیکھ سکتے ہیں۔",
+   "cap": "But the supermoon is real. A bit bigger and a bit brighter. And on 24 December, you can see it yourself.",
+   "tag": "",
+   "sec": "NATEEJA"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/ali_moon.png",
+   "ur": "علی کہتا ہے: \"بھائی، چوبیس دسمبر کو میں انگوٹھا ٹیسٹ ضرور کروں گا!\"",
+   "cap": "Ali: \"Bhai, on 24 December I'm definitely doing the thumb test!\"",
+   "tag": "AAP KI BAARI",
+   "sec": "AAP KI BAARI"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/endq.png",
+   "ur": "اب آپ بتائیں: آپ کو افق پر چاند کتنا بڑا لگتا ہے؟ انگوٹھا ٹیسٹ کر کے کمنٹ میں نتیجہ لکھیں۔",
+   "cap": "Now you tell us: how big does the horizon Moon look to you? Do the thumb test and write your result in the comments.",
+   "tag": "AAP KI BAARI",
+   "sec": "AAP KI BAARI"
+  },
+  {
+   "img": "/home/claude/work/mo01/img/endq.png",
+   "ur": "اور اسرارورس کو سبسکرائب ضرور کریں۔ اگلی کیس فائل میں ملتے ہیں!",
+   "cap": "And don't forget to subscribe to Asrarverse. See you in the next case file!",
+   "tag": "",
+   "sec": "AAP KI BAARI"
+  },
+  {
+   "card": "end",
+   "img": "/home/claude/work/mo01/img/phone_photo.png",
+   "dur": 7.0
+  }
+ ]
+}
