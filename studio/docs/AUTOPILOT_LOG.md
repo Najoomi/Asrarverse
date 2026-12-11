@@ -30,3 +30,8 @@ Scheduled: S_gem1314 7 Dec 19:30 (456561493) · GE01 Geminids 7 Dec 20:00 (45023
 - Scheduled: S_gem12 12 Dec 19:30 (461488792) · S_gem13 13 Dec 19:30 (461488836) · MO01 "Chaand Ufaq Par BADA Kyun Lagta Hai? + Supermoon 24 Dec 2026" 5:02 → Mon 14 Dec 20:00 (461549394).
 - MO01 fact-check: 1 FIX (24 Dec = closest full Moon of 2026, 06:28 PKT, ~356,740 km) + 7 SOFTEN applied. Moonrise 23 Dec before sunset / 24 Dec ~15–20 min after, ENE.
 - Dec budget: 17/20. Remaining 3: long Wed 16, long Fri 18, +1 (Supermoon reminder Short ~23 Dec belongs to the next month's budget? no — December; keep 1 slot for 23 Dec Supermoon Short).
+
+## 12 Dec 2026 run
+- 11 Dec published: HB01 0zsCEmmCRE0.
+- SO01 "Saal Ka Sab Se Chhota Din 21–22 Dec Kyun?" 4:53 → Wed 16 Dec 20:00 (464577614). Fact-check (PyEphem): 3 FIX + 5 SOFTEN applied — solstice 22 Dec 01:50 PKT; Lahore 10h14m / 14h21m; Karachi 10h43m / 13h49m; earliest sunset Karachi 29 Nov, Lahore 3 Dec; latest sunrise 8–14 Jan; perihelion 3 Jan 2027.
+- Dec budget 18/20. Left: long Fri 18 Dec + Supermoon reminder Short 23 Dec 19:30.
