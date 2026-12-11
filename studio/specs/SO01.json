@@ -1,0 +1,303 @@
+{
+ "slug": "SO01",
+ "mode": "long",
+ "workdir": "/home/claude/work/so01/out",
+ "title": "SAB SE CHHOTA DIN",
+ "sub": "21–22 December ka raaz",
+ "next": "JALD AA RAHI HAI",
+ "seed": 16,
+ "beats": [
+  {
+   "img": "/home/claude/work/so01/img/winter_evening.png",
+   "ur": "دسمبر کی ایک شام۔ ابھی پانچ ہی بجے ہیں، اور اندھیرا ہونے لگا ہے۔",
+   "cap": "A December evening. It's only five o'clock, and it's already getting dark.",
+   "tag": "EK SAWAL",
+   "sec": ""
+  },
+  {
+   "img": "/home/claude/work/so01/img/ali_window.png",
+   "ur": "علی کہتا ہے: \"بھائی، سردیوں میں دن اتنا جلدی کیوں ختم ہو جاتا ہے؟\"",
+   "cap": "Ali asks: \"Bhai, why does the day end so early in winter?\"",
+   "tag": "",
+   "sec": "",
+   "cx": 0.2
+  },
+  {
+   "img": "/home/claude/work/so01/img/hamza_think.png",
+   "ur": "حمزہ کہتا ہے: \"اس کی وجہ ہے زمین کا جھکاؤ۔ اور اسی جھکاؤ کی وجہ سے اکیس، بائیس دسمبر کو سال کا سب سے چھوٹا دن آتا ہے۔\"",
+   "cap": "Hamza: \"The reason is Earth's tilt. And because of that tilt, around 21–22 December comes the shortest day of the year.\"",
+   "tag": "JHUKAO",
+   "sec": ""
+  },
+  {
+   "img": "/home/claude/work/so01/img/casefile.png",
+   "ur": "تو آج کا سوال: سال کا سب سے چھوٹا دن کیوں ہوتا ہے؟ اور کیا سردی اس لیے ہے کہ سورج دور چلا جاتا ہے؟",
+   "cap": "So today's question: why is there a shortest day? And is winter cold because the Sun moves far away?",
+   "tag": "EK SAWAL",
+   "sec": ""
+  },
+  {
+   "card": "title",
+   "img": "/home/claude/work/so01/img/winter_evening.png",
+   "dur": 4.0
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_tilt.png",
+   "ur": "زمین سیدھی کھڑی ہو کر نہیں گھومتی۔ اس کا محور تقریباً ساڑھے تئیس ڈگری جھکا ہوا ہے۔",
+   "cap": "Earth doesn't spin standing straight up. Its axis is tilted by about twenty-three and a half degrees.",
+   "tag": "23.4°",
+   "sec": "ZAMEEN KA JHUKAO"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_orbit.png",
+   "ur": "اور یہ جھکاؤ پورا سال ایک ہی سمت میں رہتا ہے، جب زمین سورج کے گرد چکر لگاتی ہے۔",
+   "cap": "And that tilt keeps pointing the same direction all year as Earth goes around the Sun.",
+   "tag": "SAAL BHAR",
+   "sec": "ZAMEEN KA JHUKAO"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_orbit.png",
+   "ur": "دسمبر میں زمین کا شمالی حصہ، جس میں پاکستان اور ہندوستان ہیں، سورج سے تھوڑا دور جھکا ہوتا ہے۔",
+   "cap": "In December, Earth's northern half, where Pakistan and India are, is tilted slightly away from the Sun.",
+   "tag": "DISAMBER",
+   "sec": "ZAMEEN KA JHUKAO"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_orbit.png",
+   "ur": "اور جون میں یہی شمالی حصہ سورج کی طرف جھکا ہوتا ہے۔ اسی لیے وہاں گرمی اور لمبے دن۔",
+   "cap": "And in June the same northern half is tilted toward the Sun. That's why there's summer and long days.",
+   "tag": "JUN",
+   "sec": "ZAMEEN KA JHUKAO"
+  },
+  {
+   "img": "/home/claude/work/so01/img/ali_question.png",
+   "ur": "علی پوچھتا ہے: \"تو جھکاؤ سے دن چھوٹا کیسے ہو جاتا ہے؟\"",
+   "cap": "Ali asks: \"But how does a tilt make the day shorter?\"",
+   "tag": "",
+   "sec": "ZAMEEN KA JHUKAO"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_daylight.png",
+   "ur": "حمزہ سمجھاتا ہے: \"دسمبر میں سورج آسمان میں نیچا اور چھوٹا راستہ طے کرتا ہے۔ مشرق سے کچھ جنوب کی طرف نکلتا ہے، اور مغرب سے کچھ جنوب کی طرف ڈوب جاتا ہے۔\"",
+   "cap": "Hamza explains: \"In December the Sun takes a low, short path across the sky. It rises south of east, and sets south of west.\"",
+   "tag": "DIN KA RAASTA",
+   "sec": "CHHOTA RAASTA"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_daylight.png",
+   "ur": "راستہ چھوٹا، تو دن بھی چھوٹا۔ اور جون میں سورج اونچا اور لمبا راستہ لیتا ہے۔",
+   "cap": "Short path, short day. In June, the Sun takes a high, long path.",
+   "tag": "CHHOTA DIN",
+   "sec": "CHHOTA RAASTA"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_hours.png",
+   "ur": "مثال کے طور پر، لاہور میں دسمبر کے سب سے چھوٹے دن میں تقریباً دس گھنٹے روشنی ہوتی ہے۔ اور جون میں تقریباً چودہ گھنٹے۔",
+   "cap": "For example, in Lahore the shortest December day has about ten hours of daylight. In June, about fourteen.",
+   "tag": "LAHORE ~10 GHANTE",
+   "sec": "CHHOTA RAASTA"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_hours.png",
+   "ur": "کراچی خط استوا کے زیادہ قریب ہے، اس لیے وہاں فرق کم ہوتا ہے۔ اور شمال میں جائیں تو فرق اور بڑھ جاتا ہے۔",
+   "cap": "Karachi is closer to the equator, so the difference is smaller there. Go further north, and the difference grows.",
+   "tag": "KARACHI",
+   "sec": "CHHOTA RAASTA"
+  },
+  {
+   "img": "/home/claude/work/so01/img/low_sun.png",
+   "ur": "اور دوسری بات: نیچے سورج کی دھوپ ترچھی پڑتی ہے۔ وہی روشنی زیادہ جگہ پر پھیل جاتی ہے، اس لیے کم گرم کرتی ہے۔",
+   "cap": "And second: a low Sun's light hits at a slant. The same light spreads over more ground, so it heats less.",
+   "tag": "TIRCHHI DHOOP",
+   "sec": "CHHOTA RAASTA"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_torch.png",
+   "ur": "یہ ٹارچ کی طرح ہے۔ سیدھی ٹارچ ایک چھوٹا، تیز دائرہ بناتی ہے۔ ترچھی ٹارچ بڑا، مدھم دائرہ۔",
+   "cap": "It's like a torch. Pointed straight down, it makes a small bright spot. Tilted, a big dim one.",
+   "tag": "TORCH TEST",
+   "sec": "CHHOTA RAASTA"
+  },
+  {
+   "img": "/home/claude/work/so01/img/ali_question.png",
+   "ur": "علی پوچھتا ہے: \"لیکن کیا سردیوں میں سورج زمین سے دور نہیں چلا جاتا؟\"",
+   "cap": "Ali asks: \"But doesn't the Sun move far from Earth in winter?\"",
+   "tag": "SURAJ DOOR?",
+   "sec": "SURAJ DOOR?"
+  },
+  {
+   "img": "/home/claude/work/so01/img/hamza_think.png",
+   "ur": "حمزہ ہنستا ہے: \"یہ سب سے مشہور غلط فہمی ہے۔ سچ اس کے بالکل الٹ ہے!\"",
+   "cap": "Hamza laughs: \"That's the most famous misconception. The truth is the opposite!\"",
+   "tag": "ULTA!",
+   "sec": "SURAJ DOOR?"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_perihelion.png",
+   "ur": "زمین سورج کے سب سے قریب جنوری کے شروع میں ہوتی ہے، تقریباً تین جنوری کو۔ یعنی ہماری سردیوں کے بیچ میں!",
+   "cap": "Earth is closest to the Sun in early January, around the third. Right in the middle of our winter!",
+   "tag": "3 JANUARY",
+   "sec": "SURAJ DOOR?"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_perihelion.png",
+   "ur": "زمین کا راستہ تقریباً گول ہے۔ قریب ترین اور دور ترین فاصلے میں صرف تقریباً تین فیصد کا فرق ہے۔ موسم اس سے نہیں بنتے۔",
+   "cap": "Earth's orbit is nearly round. The closest and farthest distances differ by only about three percent. That's not what makes seasons.",
+   "tag": "~3%",
+   "sec": "SURAJ DOOR?"
+  },
+  {
+   "img": "/home/claude/work/so01/img/australia_beach.png",
+   "ur": "اور اگر فاصلہ وجہ ہوتا، تو پوری زمین پر ایک ساتھ سردی ہوتی۔ لیکن دسمبر میں آسٹریلیا میں گرمیاں ہیں!",
+   "cap": "And if distance were the reason, the whole Earth would be cold at once. But in December, it's summer in Australia!",
+   "tag": "AUSTRALIA",
+   "sec": "SURAJ DOOR?"
+  },
+  {
+   "img": "/home/claude/work/so01/img/australia_beach.png",
+   "ur": "جنوبی حصے کے لیے اکیس بائیس دسمبر سال کا سب سے لمبا دن ہوتا ہے۔",
+   "cap": "For the southern half, 21–22 December is the longest day of the year.",
+   "tag": "ULTA MAUSAM",
+   "sec": "SURAJ DOOR?"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_solstice.png",
+   "ur": "اس خاص لمحے کو انقلاب سرمائی، یا ونٹر سولسٹس کہتے ہیں۔ جب شمالی حصہ سورج سے سب سے زیادہ دور جھکا ہوتا ہے۔",
+   "cap": "This special moment is called the winter solstice: when the northern half is tilted farthest away from the Sun.",
+   "tag": "SOLSTICE",
+   "sec": "SOLSTICE"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_solstice.png",
+   "ur": "اس سال یہ لمحہ پاکستان کے وقت کے مطابق اکیس اور بائیس دسمبر کی درمیانی رات، تقریباً ایک بج کر پچاس منٹ پر آئے گا۔",
+   "cap": "This year, that moment comes at about 1:50 a.m. on the night between 21 and 22 December, Pakistan time.",
+   "tag": "22 DEC · 1:50 AM",
+   "sec": "SOLSTICE"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_hours.png",
+   "ur": "اس لیے اکیس اور بائیس دسمبر کے دن تقریباً برابر چھوٹے ہوں گے۔ فرق ایک سیکنڈ سے بھی کم ہے۔",
+   "cap": "So 21 and 22 December will be almost equally short. The difference is less than a second.",
+   "tag": "21–22 DEC",
+   "sec": "SOLSTICE"
+  },
+  {
+   "img": "/home/claude/work/so01/img/sunrise_village.png",
+   "ur": "اور اس کے بعد؟ دن آہستہ آہستہ لمبے ہونے لگتے ہیں۔ شروع میں ہر دن صرف چند سیکنڈ زیادہ روشنی، لیکن فروری تک ہر دن ایک منٹ سے بھی زیادہ۔",
+   "cap": "And after that? The days slowly get longer. At first only a few seconds more each day, but by February, more than a minute a day.",
+   "tag": "PHIR SE",
+   "sec": "SOLSTICE"
+  },
+  {
+   "img": "/home/claude/work/so01/img/sunset_city.png",
+   "ur": "اب ایک عجیب بات۔ سب سے جلدی غروب آفتاب اکیس دسمبر کو نہیں ہوتا، بلکہ نومبر کے آخر یا دسمبر کے شروع میں!",
+   "cap": "Now a strange one. The earliest sunset isn't on 21 December, but in late November or early December!",
+   "tag": "AJEEB BAAT",
+   "sec": "AJEEB BAAT"
+  },
+  {
+   "img": "/home/claude/work/so01/img/sunrise_village.png",
+   "ur": "اور سب سے دیر سے طلوع آفتاب جنوری کے پہلے آدھے حصے میں ہوتا ہے۔",
+   "cap": "And the latest sunrise comes in the first half of January.",
+   "tag": "DER SE SUBAH",
+   "sec": "AJEEB BAAT"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_noon.png",
+   "ur": "وجہ یہ ہے کہ سورج کے حساب سے دوپہر کا وقت گھڑی کے مقابلے میں سال بھر تھوڑا آگے پیچھے ہوتا ہے۔ زمین کے جھکاؤ اور بیضوی راستے کی وجہ سے۔",
+   "cap": "The reason: solar noon shifts a little against the clock through the year, because of Earth's tilt and its oval path.",
+   "tag": "DOPAHAR KHISAKTI HAI",
+   "sec": "AJEEB BAAT"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_noon.png",
+   "ur": "تو سب سے چھوٹا دن وہی ہے، لیکن وہ گھڑی پر تھوڑا کھسکا ہوا ہوتا ہے۔",
+   "cap": "So the shortest day is still the shortest, but it sits slightly shifted on the clock.",
+   "tag": "",
+   "sec": "AJEEB BAAT"
+  },
+  {
+   "img": "/home/claude/work/so01/img/ali_happy.png",
+   "ur": "علی کہتا ہے: \"یعنی دسمبر کے آخر میں شام کو اندھیرا تھوڑا دیر سے ہونے لگتا ہے!\"",
+   "cap": "Ali: \"So by late December, it starts getting dark a little later in the evening!\"",
+   "tag": "",
+   "sec": "AJEEB BAAT"
+  },
+  {
+   "img": "/home/claude/work/so01/img/arctic_night.png",
+   "ur": "اور زمین کے سب سے شمالی حصوں میں؟ وہاں ان دنوں سورج نکلتا ہی نہیں۔ اسے پولر نائٹ کہتے ہیں۔",
+   "cap": "And in Earth's far north? These days, the Sun doesn't rise at all. It's called the polar night.",
+   "tag": "POLAR NIGHT",
+   "sec": "DUNIYA BHAR"
+  },
+  {
+   "img": "/home/claude/work/so01/img/antarctic_sun.png",
+   "ur": "اور انٹارکٹیکا کے زیادہ تر حصے میں اس وقت چوبیس گھنٹے دھوپ رہتی ہے۔ سورج ڈوبتا ہی نہیں۔",
+   "cap": "And across most of Antarctica right now, there's sunlight around the clock. The Sun never sets.",
+   "tag": "24 GHANTE DHOOP",
+   "sec": "DUNIYA BHAR"
+  },
+  {
+   "img": "/home/claude/work/so01/img/stone_circle.png",
+   "ur": "قدیم انسانوں نے بھی یہ دن پہچانا۔ برطانیہ کے سٹون ہینج جیسی قدیم جگہیں سورج کے ان خاص دنوں کی سمت میں بنی لگتی ہیں۔",
+   "cap": "Ancient people noticed this day too. Ancient sites like Stonehenge in Britain appear to be aligned with these special days of the Sun.",
+   "tag": "QADEEM INSAAN",
+   "sec": "DUNIYA BHAR"
+  },
+  {
+   "img": "/home/claude/work/so01/img/shadow_stick.png",
+   "ur": "اور آپ خود بھی ناپ سکتے ہیں۔ دوپہر کو ایک ڈنڈا سیدھا کھڑا کریں۔ دسمبر میں اس کا سایہ سال بھر میں سب سے لمبا ہوگا۔",
+   "cap": "And you can measure it yourself. Stand a stick upright at noon. In December, its shadow will be the longest of the year.",
+   "tag": "SAAYA TEST",
+   "sec": "DUNIYA BHAR"
+  },
+  {
+   "img": "/home/claude/work/so01/img/winter_evening.png",
+   "ur": "تو کیس فائل کا نتیجہ: سردی اس لیے نہیں کہ سورج دور ہے۔ بلکہ اس لیے کہ زمین جھکی ہوئی ہے۔",
+   "cap": "So, the case file verdict: winter isn't because the Sun is far. It's because Earth is tilted.",
+   "tag": "NATEEJA",
+   "sec": "NATEEJA"
+  },
+  {
+   "img": "/home/claude/work/so01/img/diagram_tilt.png",
+   "ur": "دسمبر میں شمالی حصہ سورج سے دور جھکا ہوتا ہے۔ سورج نیچا، دن چھوٹے، اور دھوپ ترچھی۔",
+   "cap": "In December the northern half tilts away. The Sun is low, days are short, and sunlight is slanted.",
+   "tag": "",
+   "sec": "NATEEJA"
+  },
+  {
+   "img": "/home/claude/work/so01/img/sunrise_village.png",
+   "ur": "اور اکیس بائیس دسمبر کے بعد، روشنی پھر سے واپس آنے لگتی ہے۔",
+   "cap": "And after 21–22 December, the light starts coming back.",
+   "tag": "",
+   "sec": "NATEEJA"
+  },
+  {
+   "img": "/home/claude/work/so01/img/ali_window.png",
+   "ur": "علی کہتا ہے: \"بھائی، میں بائیس دسمبر کو ڈنڈے والا سایہ ناپوں گا!\"",
+   "cap": "Ali: \"Bhai, on 22 December I'll measure the stick's shadow!\"",
+   "tag": "AAP KI BAARI",
+   "sec": "AAP KI BAARI",
+   "cx": 0.2
+  },
+  {
+   "img": "/home/claude/work/so01/img/endq.png",
+   "ur": "اب آپ بتائیں: آپ کے شہر میں آج سورج کب ڈوبا؟ کمنٹ میں شہر کا نام اور وقت لکھیں۔",
+   "cap": "Now you tell us: what time did the Sun set in your city today? Write your city and the time in the comments.",
+   "tag": "AAP KI BAARI",
+   "sec": "AAP KI BAARI"
+  },
+  {
+   "img": "/home/claude/work/so01/img/endq.png",
+   "ur": "اور اسرارورس کو سبسکرائب ضرور کریں۔ اگلی کیس فائل میں ملتے ہیں!",
+   "cap": "And don't forget to subscribe to Asrarverse. See you in the next case file!",
+   "tag": "",
+   "sec": "AAP KI BAARI"
+  },
+  {
+   "card": "end",
+   "img": "/home/claude/work/so01/img/sunrise_village.png",
+   "dur": 7.0
+  }
+ ]
+}
