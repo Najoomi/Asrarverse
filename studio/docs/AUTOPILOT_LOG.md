@@ -1,4 +1,6 @@
 # Asrarverse 30-day challenge log (rebuilt 6 Dec 2026 — the original log was lost in the workspace reset)
+
+> SHORTS: follow studio/docs/SHORTS_RULES.md (13 Dec audit) for every Short.
 Challenge: 20 Nov–19 Dec 2026. Cadence: Short daily 19:30 PKT; long Mon/Wed/Fri 20:00 PKT. Metricool blogId 8231391, YouTube only (free plan 20 posts/month). Never post to Instagram najoomi_k.
 
 ## Published IDs (YouTube)

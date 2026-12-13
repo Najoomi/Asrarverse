@@ -1,0 +1,44 @@
+{
+ "slug": "S_gem13b",
+ "mode": "short",
+ "workdir": "/home/claude/work/s_gem13b",
+ "header": "35 KM PER SECOND KA TOOTA TARA?",
+ "seed": 23,
+ "beats": [
+  {
+   "img": "/home/claude/work/gem/img/sky.png",
+   "cx": 0.3,
+   "ur": "ایک ٹوٹا ہوا تارا پینتیس کلومیٹر فی سیکنڈ کی رفتار سے آتا ہے؟",
+   "cap": "Ek toota hua tara 35 KM PER SECOND se aata hai?"
+  },
+  {
+   "img": "/home/claude/work/gem/img/field.png",
+   "cx": 0.6,
+   "ur": "جی ہاں۔ یہ ریت کے دانے جتنا ذرہ ہوتا ہے، جو کراچی سے لاہور جتنا فاصلہ تقریباً تیس سیکنڈ میں طے کر لے۔",
+   "cap": "Ret ke daane jitna zarra, jo KARACHI se LAHORE ~30 second mein!"
+  },
+  {
+   "img": "/home/claude/work/gem/img/sky.png",
+   "cx": 0.75,
+   "ur": "اتنی رفتار پر یہ زمین سے ستر سے سو کلومیٹر اوپر ہی جل جاتا ہے۔",
+   "cap": "Itni raftaar par yeh 70–100 KM upar hi JAL jata hai."
+  },
+  {
+   "img": "/home/claude/work/gem/img/sky.png",
+   "cx": 0.5,
+   "ur": "اور جو روشنی ہم دیکھتے ہیں، وہ صرف ذرے کی نہیں، اس کے ارد گرد کی گرم ہوا کی بھی ہوتی ہے۔",
+   "cap": "Roshni sirf zarre ki nahi, aas paas ki GARAM HAWA ki bhi!"
+  },
+  {
+   "img": "/home/claude/work/gem/img/lie.png",
+   "ur": "اور اسی ہفتے جیمنڈز کی راتوں میں، اندھیرے آسمان کے نیچے، گھنٹے میں درجنوں دکھ سکتے ہیں۔",
+   "cap": "Is hafte GEMINIDS: andheray aasman mein ghante mein DARJANON!"
+  },
+  {
+   "img": "/home/claude/work/gem/img/field.png",
+   "cx": 0.2,
+   "ur": "ایسے اسرار کے لیے فالو کریں۔",
+   "cap": "Aise ASRAR ke liye FOLLOW karein."
+  }
+ ]
+}
