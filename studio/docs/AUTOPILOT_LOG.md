@@ -42,3 +42,10 @@ Scheduled: S_gem1314 7 Dec 19:30 (456561493) · GE01 Geminids 7 Dec 20:00 (45023
 - New standing rules saved: studio/docs/SHORTS_RULES.md.
 - 13 Dec Short rebuilt to the rules: S_gem13b "Ek Toota Hua Tara 35 KM Per Second Se Aata Hai?" 28.6 s, ends "Aise asrar ke liye follow karein". Replaced media/text in Metricool post (now 466085288; Najoomi had added Instagram Reel — kept).
 - Najoomi (11 Dec): no long video 18 Dec / no more long videos this month → Shorts only: solstice Short 20 Dec 19:30 ("Kal"), Supermoon Short 23 Dec 19:30 ("Kal raat"). 14 Dec run prompt updated.
+
+## Weekly review — 13 Dec 2026
+- Channel: 5 subs (+1), 2,524 total views (6 Dec: 1,178 → +1,346), 41 videos.
+- 1–12 Dec by video: best = Short "Mars Par Bina Suit? Sirf Chand Second!" 133 views, +1 sub (hook question + surprising fact). Geminids dated Short (7 Dec) 86.9% avg viewed (highest retention). Other Shorts 4–39 views.
+- Long videos still weak: GE01 3 views / 0.6% avg viewed; AS01 17%; MA01/HB01 near zero so far.
+- Conclusion: Shorts with a personal hook question/number work; long videos get almost no reach at this channel size → matches Najoomi's 13 Dec Shorts rules and "no more long videos this month".
+- Next: solstice Short 20 Dec, Supermoon Short 23 Dec (both "Kal" hooks). Wrap-up + January plan on 20 Dec 21:00 (combined with this weekly review).
