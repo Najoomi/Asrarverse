@@ -37,3 +37,8 @@ Scheduled: S_gem1314 7 Dec 19:30 (456561493) · GE01 Geminids 7 Dec 20:00 (45023
 - 11 Dec published: HB01 0zsCEmmCRE0.
 - SO01 "Saal Ka Sab Se Chhota Din 21–22 Dec Kyun?" 4:53 → Wed 16 Dec 20:00 (464577614). Fact-check (PyEphem): 3 FIX + 5 SOFTEN applied — solstice 22 Dec 01:50 PKT; Lahore 10h14m / 14h21m; Karachi 10h43m / 13h49m; earliest sunset Karachi 29 Nov, Lahore 3 Dec; latest sunrise 8–14 Jan; perihelion 3 Jan 2027.
 - Dec budget 18/20. Left: long Fri 18 Dec + Supermoon reminder Short 23 Dec 19:30.
+
+## 13 Dec 2026 (Najoomi's Shorts rules)
+- New standing rules saved: studio/docs/SHORTS_RULES.md.
+- 13 Dec Short rebuilt to the rules: S_gem13b "Ek Toota Hua Tara 35 KM Per Second Se Aata Hai?" 28.6 s, ends "Aise asrar ke liye follow karein". Replaced media/text in Metricool post (now 466085288; Najoomi had added Instagram Reel — kept).
+- Najoomi (11 Dec): no long video 18 Dec / no more long videos this month → Shorts only: solstice Short 20 Dec 19:30 ("Kal"), Supermoon Short 23 Dec 19:30 ("Kal raat"). 14 Dec run prompt updated.
