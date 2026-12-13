@@ -49,3 +49,9 @@ Scheduled: S_gem1314 7 Dec 19:30 (456561493) · GE01 Geminids 7 Dec 20:00 (45023
 - Long videos still weak: GE01 3 views / 0.6% avg viewed; AS01 17%; MA01/HB01 near zero so far.
 - Conclusion: Shorts with a personal hook question/number work; long videos get almost no reach at this channel size → matches Najoomi's 13 Dec Shorts rules and "no more long videos this month".
 - Next: solstice Short 20 Dec, Supermoon Short 23 Dec (both "Kal" hooks). Wrap-up + January plan on 20 Dec 21:00 (combined with this weekly review).
+
+## 14 Dec 2026 run
+- Both planned Shorts already exist in Metricool (made 13 Dec 15:50 outside this session, cross-posted YT + FB Reel + IG Reel): solstice "Kal Saal Ka Sab Se Chhota Din, Phir Itni Sardi Kyun?" 20 Dec 19:30 (466098989); Supermoon "Kal Raat 2018 Ke Baad Sab Se Qareeb Poora Chaand!" 22 Dec 19:30 (466099011). Not duplicated.
+- 13 Dec Short published: YT 5nfoE3NaSzs + FB + IG.
+- MO01 (14 Dec) and SO01 (16 Dec) long videos still scheduled — awaiting Najoomi's answer on cancelling.
+- Wrap-up + January plan: 20 Dec 21:00 (trig_01NhcpbY9QLcovWUFNWbdBgo). No daily run needed before then.
