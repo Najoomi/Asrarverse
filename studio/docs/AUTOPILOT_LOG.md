@@ -1,5 +1,7 @@
 # Asrarverse 30-day challenge log (rebuilt 6 Dec 2026 — the original log was lost in the workspace reset)
 
+> 14 Dec RULE (Najoomi): NO run may make or schedule any Short in Metricool. Solstice + Supermoon Shorts (Amjid voice) already scheduled 20 & 22 Dec 7:30 PM. Daily run stopped.
+
 > SHORTS: follow studio/docs/SHORTS_RULES.md (13 Dec audit) for every Short.
 Challenge: 20 Nov–19 Dec 2026. Cadence: Short daily 19:30 PKT; long Mon/Wed/Fri 20:00 PKT. Metricool blogId 8231391, YouTube only (free plan 20 posts/month). Never post to Instagram najoomi_k.
 
@@ -59,3 +61,7 @@ Scheduled: S_gem1314 7 Dec 19:30 (456561493) · GE01 Geminids 7 Dec 20:00 (45023
 ## 14 Dec 08:25 — Najoomi: "Daily run double shot rok do"
 - Asrarverse daily run is STOPPED: no daily-run scheduled task is armed, and future runs must NOT re-arm it. No automatic Short building/posting from this session.
 - Only remaining task: 20 Dec 21:00 wrap-up report (read-only stats + plan, no posting).
+
+## 14 Dec 08:27 — Najoomi's rule for every run (daily run / weekly / any)
+- Step 4 SKIP: the solstice and Supermoon Shorts were made in Amjid's voice and are already scheduled for 20 and 22 Dec at 7:30 PM.
+- In this run and in every later run: do NOT make any Short and do NOT schedule anything in Metricool. If a run already made a Short, do NOT schedule it.
