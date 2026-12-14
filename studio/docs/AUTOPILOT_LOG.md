@@ -55,3 +55,7 @@ Scheduled: S_gem1314 7 Dec 19:30 (456561493) · GE01 Geminids 7 Dec 20:00 (45023
 - 13 Dec Short published: YT 5nfoE3NaSzs + FB + IG.
 - MO01 (14 Dec) and SO01 (16 Dec) long videos still scheduled — awaiting Najoomi's answer on cancelling.
 - Wrap-up + January plan: 20 Dec 21:00 (trig_01NhcpbY9QLcovWUFNWbdBgo). No daily run needed before then.
+
+## 14 Dec 08:25 — Najoomi: "Daily run double shot rok do"
+- Asrarverse daily run is STOPPED: no daily-run scheduled task is armed, and future runs must NOT re-arm it. No automatic Short building/posting from this session.
+- Only remaining task: 20 Dec 21:00 wrap-up report (read-only stats + plan, no posting).
